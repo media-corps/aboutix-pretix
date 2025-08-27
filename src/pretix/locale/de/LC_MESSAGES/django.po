@@ -35787,7 +35787,7 @@ msgstr ""
 
 #: pretix/presale/templates/pretixpresale/index.html:7
 msgid "Hello!"
-msgstr "Hallo!"
+msgstr "Herzlich Willkommen!"
 
 #: pretix/presale/templates/pretixpresale/index.html:9
 #, python-format
@@ -35795,8 +35795,8 @@ msgid ""
 "This is a self-hosted installation of <a %(a_attr)s>pretix, your free and "
 "open source ticket sales software</a>."
 msgstr ""
-"Dies ist eine selbst-gehostete Installation von <a %(a_attr)s>pretix, dem "
-"freundlichen Open Source Ticketshop</a>."
+"Genießen Sie ein unvergessliches Erlebnis und sichern Sie sich "
+"Ihre Tickets für die besten Veranstaltungen auf <a %(a_attr)s>ABOUTIX</a>."
 
 #: pretix/presale/templates/pretixpresale/index.html:15
 msgid ""
@@ -35812,7 +35812,7 @@ msgid ""
 "If you're looking to configure this installation, please <a %(a_attr)s>head "
 "over here</a>."
 msgstr ""
-"Wenn Sie diese Installation einrichten wollen, <a %(a_attr)s>schauen Sie "
+"Wenn Sie Veranstalter sind und sich ins Backend anmelden wollen, <a %(a_attr)s>schauen Sie "
 "bitte hier</a>."
 
 #: pretix/presale/templates/pretixpresale/index.html:24
@@ -37567,8 +37567,8 @@ msgstr "Kosovo"
 #~ "für ein gutes Scanergebnis benötigt wird."
 
 #~ msgctxt "widget"
-#~ msgid "event ticketing powered by pretix"
-#~ msgstr "Event-Ticketing-Software von pretix"
+#~ msgid "event ticketing powered by ABOUTIX"
+#~ msgstr "Event-Ticketing mit ABOUTIX"
 
 #~ msgid "Order status:"
 #~ msgstr "Bestellstatus:"

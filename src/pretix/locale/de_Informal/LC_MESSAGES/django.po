@@ -35738,8 +35738,8 @@ msgid ""
 "This is a self-hosted installation of <a %(a_attr)s>pretix, your free and "
 "open source ticket sales software</a>."
 msgstr ""
-"Dies ist eine selbst-gehostete Installation von <a %(a_attr)s>pretix, dem "
-"freundlichen Open Source Ticketshop</a>."
+"Genießen Sie ein unvergessliches Erlebnis "
+"und sichern Sie sich Ihre Tickets für die besten Veranstaltungen <a %(a_attr)s>ABOUTIX.</a>"
 
 #: pretix/presale/templates/pretixpresale/index.html:15
 msgid ""
@@ -37456,8 +37456,8 @@ msgstr "Kosovo"
 #~ "für ein gutes Scanergebnis benötigt wird."
 
 #~ msgctxt "widget"
-#~ msgid "event ticketing powered by pretix"
-#~ msgstr "Event-Ticketing-Software von pretix"
+#~ msgid "event ticketing powered by ABOUTIX"
+#~ msgstr "Event-Ticketing mit ABOUTIX"
 
 #~ msgid "Order status:"
 #~ msgstr "Bestellstatus:"
