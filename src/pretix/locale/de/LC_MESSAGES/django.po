@@ -20736,7 +20736,7 @@ msgid ""
 "the payment methods that fit your workflow best. Here are just two of them "
 "as examples, you can add more in the \"Settings\" part of your event."
 msgstr ""
-""ABOUTIX unterstützt eine breite Auswahl an Zahlungsanbietern, aus denen "
+"ABOUTIX unterstützt eine breite Auswahl an Zahlungsanbietern, aus denen "
 "Sie frei wählen können. Hier sind nur zwei Beispiele aufgeführt, weitere "
 "finden Sie unter dem Menüpunkt \"Einstellungen\" unter \"Zahlung\"."
 
