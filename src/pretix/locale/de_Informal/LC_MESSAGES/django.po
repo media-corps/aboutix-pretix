@@ -390,7 +390,7 @@ msgstr ""
 #: pretix/api/serializers/organizer.py:369
 #: pretix/control/views/organizer.py:1042
 msgid "pretix account invitation"
-msgstr "pretix Team-Einladung"
+msgstr "ABOUTIX Team-Einladung"
 
 #: pretix/api/serializers/organizer.py:391
 #: pretix/control/views/organizer.py:1141
@@ -732,12 +732,12 @@ msgstr ""
 #, python-brace-format
 msgid "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on pretix</a>"
 msgstr ""
-"<a {a_name_attr}>powered by {name}</a> <a {a_attr}>basierend auf pretix</a>"
+"<a {a_name_attr}>powered by {name}</a> <a {a_attr}>basierend auf ABOUTIX</a>"
 
 #: pretix/base/context.py:48
 #, python-brace-format
 msgid "<a {a_attr}>powered by {name} based on pretix</a>"
-msgstr "<a {a_attr}>powered by {name} basierend auf pretix</a>"
+msgstr "<a {a_attr}>powered by {name} basierend auf ABOUTIX</a>"
 
 #: pretix/base/context.py:55
 #, python-format
@@ -8253,14 +8253,14 @@ msgstr "Nicht gesetzt"
 
 #: pretix/base/secrets.py:119
 msgid "Random (default, works with all pretix apps)"
-msgstr "Zufällig (Standard, funktioniert mit allen pretix-Apps)"
+msgstr "Zufällig (Standard, funktioniert mit allen ABOUTIX-Apps)"
 
 #: pretix/base/secrets.py:150
 msgid ""
 "pretix signature scheme 1 (for very large events, changes semantics of "
 "offline scanning – please refer to documentation or support for details)"
 msgstr ""
-"pretix Signaturverfahren 1 (für sehr große Veranstaltungen, ändert die "
+"ABOUTIX Signaturverfahren 1 (für sehr große Veranstaltungen, ändert die "
 "Funktionsweise des Offline-Modus, bitte informiere dich in der Dokumentation "
 "oder beim Support)"
 
@@ -9726,12 +9726,12 @@ msgid ""
 "primary email address, not to the per-attendee addresses. You can however "
 "enable this in the email settings."
 msgstr ""
-"Üblicherweise fragt pretix nach einer E-Mail-Adresse pro Bestellung und "
+"Üblicherweise fragt ABOUTIX nach einer E-Mail-Adresse pro Bestellung und "
 "sendet die Bestellbestätigung an diese Adresse. Wenn du diese Option "
 "aktivierst, fragt das System zusätzlich nach einzelnen E-Mail-Adressen für "
 "jedes personalisierte Ticket in der Bestellung. Dies könnte z.B. nützlich "
 "sein, wenn du auch im Falle von Gruppenbestellungen individuelle Adressen "
-"von jeder Teilnehmer*in benötigst. pretix sendet die Bestellbestätigung "
+"von jeder Teilnehmer*in benötigst. ABOUTIX sendet die Bestellbestätigung "
 "standardmäßig nach wie vor nur an die primäre Adresse, dies kann jedoch in "
 "den E-Mail-Einstellungen angepasst werden."
 
@@ -13802,7 +13802,7 @@ msgid ""
 "already received orders might lead to unexpected behavior when sorting or "
 "changing names."
 msgstr ""
-"Dies legt fest, wie pretix Menschen nach ihren Namen fragt. Eine Änderung "
+"Dies legt fest, wie ABOUTIX Menschen nach ihren Namen fragt. Eine Änderung "
 "dieser Option, wenn bereits Bestellungen existieren, kann beim Sortieren "
 "nach Namen oder Ändern von Namen zu unerwartetem Verhalten führen."
 
@@ -19473,7 +19473,7 @@ msgid ""
 msgstr ""
 "Hallo,\n"
 "\n"
-"du wurdest in das Team eines Veranstalters auf pretix eingeladen, einer "
+"du wurdest in das Team eines Veranstalters auf ABOUTIX eingeladen, einer "
 "Plattform zum\n"
 "Verkaufen von Veranstaltungstickets.\n"
 "\n"
@@ -19489,7 +19489,7 @@ msgstr ""
 "\n"
 "Viele Grüße\n"
 "\n"
-"Das pretix-Team\n"
+"Das ABOUTIX-Team\n"
 
 #: pretix/control/templates/pretixcontrol/email/login_notice.txt:1
 #, python-format
@@ -19548,7 +19548,7 @@ msgid ""
 msgstr ""
 "Hallo,\n"
 "\n"
-"die Einstellungen deines pretix-Kontos wurden verändert. Es wurden die "
+"die Einstellungen deines ABOUTIX-Kontos wurden verändert. Es wurden die "
 "folgenden Änderungen\n"
 "vorgenommen:\n"
 "\n"
@@ -19562,7 +19562,7 @@ msgstr ""
 "%(url)s\n"
 "\n"
 "Viele Grüße\n"
-"Dein pretix-Team\n"
+"Dein ABOUTIX-Team\n"
 
 #: pretix/control/templates/pretixcontrol/email_setup.html:8
 #: pretix/control/templates/pretixcontrol/email_setup_simple.html:8
@@ -20897,7 +20897,7 @@ msgid ""
 "pretix such as hidden products, add-on products or product bundles."
 msgstr ""
 "Die Warteliste ist derzeit mit einigen fortgeschrittenen Funktionen von "
-"pretix wie z.B. versteckten Produkten, Zusatzprodukten oder Produktpaketen "
+"ABOUTIX wie z.B. versteckten Produkten, Zusatzprodukten oder Produktpaketen "
 "inkompatibel."
 
 #: pretix/control/templates/pretixcontrol/event/settings.html:371
@@ -21134,7 +21134,7 @@ msgid ""
 "website. This way, your visitors can buy their ticket right away without "
 "leaving your website."
 msgstr ""
-"Das pretix-Widget ist ein Weg, den Ticketshop in deine Event-Website "
+"Das ABOUTIX-Widget ist ein Weg, den Ticketshop in deine Event-Website "
 "einzubetten. Auf diese Weise können Besucher deiner Website ein Ticket "
 "erwerben, ohne die Website verlassen zu müssen."
 
@@ -22721,7 +22721,7 @@ msgstr "Berechtigungen"
 
 #: pretix/control/templates/pretixcontrol/oauth/authorized.html:59
 msgid "No applications have access to your pretix account."
-msgstr "Derzeit haben keine Apps Zugriff auf dein pretix-Konto."
+msgstr "Derzeit haben keine Apps Zugriff auf dein ABOUTIX-Konto."
 
 #: pretix/control/templates/pretixcontrol/order/approve.html:4
 #: pretix/control/templates/pretixcontrol/order/approve.html:8
@@ -29315,7 +29315,7 @@ msgstr "Automatischer Check-In"
 #: pretix/plugins/stripe/apps.py:35 pretix/plugins/ticketoutputpdf/apps.py:48
 #: pretix/plugins/webcheckin/apps.py:34
 msgid "the pretix team"
-msgstr "Das pretix-Team"
+msgstr "Das ABOUTIX-Team"
 
 #: pretix/plugins/autocheckin/apps.py:39
 msgid "Automatically check-in specific tickets after they have been sold."
@@ -38622,7 +38622,7 @@ msgstr "Kosovo"
 #~ "\n"
 #~ "du wurdest in das Team einer Veranstaltung eingeladen, die ihren "
 #~ "Vorverkauf\n"
-#~ "mit pretix abwickelt.\n"
+#~ "mit ABOUTIX abwickelt.\n"
 #~ "\n"
 #~ "Veranstaltung: %(event)s\n"
 #~ "\n"
@@ -38635,7 +38635,7 @@ msgstr "Kosovo"
 #~ "\n"
 #~ "Viele Grüße\n"
 #~ "\n"
-#~ "Das pretix-Team\n"
+#~ "Das ABOUTIX-Team\n"
 
 #~ msgid "Change permissions"
 #~ msgstr "Berechtigungen verändern"
