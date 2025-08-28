@@ -740,8 +740,8 @@ msgstr "<a {a_attr}>powered by {name} basierend auf pretix</a>"
 
 #: pretix/base/context.py:55
 #, python-format
-msgid "<a %(a_attr)s>ticketing powered by pretix</a>"
-msgstr "<a %(a_attr)s>Event-Ticketing-Software von pretix</a>"
+msgid "<a %(a_attr)s>ticketing powered by ABOUTIX</a>"
+msgstr "<a %(a_attr)s>Event-Ticketing mit ABOUTIX</a>"
 
 #: pretix/base/context.py:64
 msgid "source code"
