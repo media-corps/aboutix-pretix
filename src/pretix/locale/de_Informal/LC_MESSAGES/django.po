@@ -24630,13 +24630,13 @@ msgstr "Gerät verbinden:"
 #: pretix/control/templates/pretixcontrol/organizers/device_connect.html:11
 msgid ""
 "Download an app that is compatible with pretix. For example, our check-in "
-"app <strong>ABOUTIX</strong> is available on all major platforms."
+"app <strong>pretixSCAN</strong> is available on all major platforms."
 msgstr ""
-"Laden Sie eine App herunter, die mit pretix kompatibel ist, wie z.B. unsere "
+"Laden Sie eine App herunter, die mit ABOUTIX kompatibel ist, wie z.B. unsere "
 "Check-in-App <strong>ABOUTIX</strong>."
 
 #: pretix/control/templates/pretixcontrol/organizers/device_connect.html:14
-msgid "Download ABOUTIX"
+msgid "Download pretixSCAN"
 msgstr "ABOUTIX herunterladen"
 
 #: pretix/control/templates/pretixcontrol/organizers/device_connect.html:18
