@@ -366,7 +366,7 @@ class TeamInviteSerializer(serializers.ModelSerializer):
         try:
             mail(
                 instance.email,
-                _('pretix account invitation'),
+                _('ABOUTIX account invitation'),
                 'pretixcontrol/email/invitation.txt',
                 {
                     'user': self,
