@@ -389,7 +389,7 @@ msgstr ""
 
 #: pretix/api/serializers/organizer.py:369
 #: pretix/control/views/organizer.py:1042
-msgid "pretix account invitation"
+msgid "ABOUTIX account invitation"
 msgstr "ABOUTIX Team-Einladung"
 
 #: pretix/api/serializers/organizer.py:391
@@ -730,13 +730,13 @@ msgstr ""
 
 #: pretix/base/context.py:38
 #, python-brace-format
-msgid "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on pretix</a>"
+msgid "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on ABOUTIX</a>"
 msgstr ""
 "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>basierend auf ABOUTIX</a>"
 
 #: pretix/base/context.py:48
 #, python-brace-format
-msgid "<a {a_attr}>powered by {name} based on pretix</a>"
+msgid "<a {a_attr}>powered by {name} based on ABOUTIX</a>"
 msgstr "<a {a_attr}>powered by {name} basierend auf ABOUTIX</a>"
 
 #: pretix/base/context.py:55
@@ -8257,7 +8257,7 @@ msgstr "Zufällig (Standard, funktioniert mit allen ABOUTIX-Apps)"
 
 #: pretix/base/secrets.py:150
 msgid ""
-"pretix signature scheme 1 (for very large events, changes semantics of "
+"ABOUTIX signature scheme 1 (for very large events, changes semantics of "
 "offline scanning – please refer to documentation or support for details)"
 msgstr ""
 "ABOUTIX Signaturverfahren 1 (für sehr große Veranstaltungen, ändert die "
@@ -9717,7 +9717,7 @@ msgstr "E-Mail-Adressen pro Ticket erfassen"
 
 #: pretix/base/settings.py:380
 msgid ""
-"Normally, pretix asks for one email address per order and the order "
+"Normally, ABOUTIX asks for one email address per order and the order "
 "confirmation will be sent only to that email address. If you enable this "
 "option, the system will additionally ask for individual email addresses for "
 "every personalized ticket. This might be useful if you want to obtain "
@@ -13798,7 +13798,7 @@ msgstr "Namensformat"
 
 #: pretix/control/forms/event.py:523 pretix/control/forms/organizer.py:462
 msgid ""
-"This defines how pretix will ask for human names. Changing this after you "
+"This defines how ABOUTIX will ask for human names. Changing this after you "
 "already received orders might lead to unexpected behavior when sorting or "
 "changing names."
 msgstr ""
@@ -19456,7 +19456,7 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"you have been invited to a team on pretix, a platform to perform event\n"
+"you have been invited to a team on ABOUTIX, a platform to perform event\n"
 "ticket sales.\n"
 "\n"
 "Organizer: %(organizer)s\n"
@@ -19531,7 +19531,7 @@ msgstr ""
 msgid ""
 "Hello,\n"
 "\n"
-"this is to inform you that the account information of your pretix account "
+"this is to inform you that the account information of your ABOUTIX account "
 "has been\n"
 "changed. In particular, the following changes have been performed:\n"
 "\n"
@@ -20702,8 +20702,7 @@ msgstr ""
 
 #: pretix/control/templates/pretixcontrol/event/quick_setup.html:153
 msgid ""
-"pretix supports a <a href=\"https://pretix.eu/about/en/features/payment\" "
-"target=\"_blank\">wide range of payment providers</a> allowing you to choose "
+"ABOUTIX supports a wide range of payment providers allowing you to choose "
 "the payment methods that fit your workflow best. Here are just two of them "
 "as examples, you can add more in the \"Settings\" part of your event."
 msgstr ""
@@ -20894,7 +20893,7 @@ msgstr "Warenkorb"
 #: pretix/control/templates/pretixcontrol/event/settings.html:365
 msgid ""
 "The waiting list currently is not compatible with some advanced features of "
-"pretix such as hidden products, add-on products or product bundles."
+"ABOUTIX such as hidden products, add-on products or product bundles."
 msgstr ""
 "Die Warteliste ist derzeit mit einigen fortgeschrittenen Funktionen von "
 "ABOUTIX wie z.B. versteckten Produkten, Zusatzprodukten oder Produktpaketen "
@@ -21130,7 +21129,7 @@ msgstr "Ticket-Codes"
 
 #: pretix/control/templates/pretixcontrol/event/widget.html:10
 msgid ""
-"The pretix widget is a way to embed your ticket shop into your event "
+"The ABOUTIX widget is a way to embed your ticket shop into your event "
 "website. This way, your visitors can buy their ticket right away without "
 "leaving your website."
 msgstr ""
@@ -22720,7 +22719,7 @@ msgid "Permissions"
 msgstr "Berechtigungen"
 
 #: pretix/control/templates/pretixcontrol/oauth/authorized.html:59
-msgid "No applications have access to your pretix account."
+msgid "No applications have access to your ABOUTIX account."
 msgstr "Derzeit haben keine Apps Zugriff auf dein ABOUTIX-Konto."
 
 #: pretix/control/templates/pretixcontrol/order/approve.html:4
@@ -24628,14 +24627,14 @@ msgstr "Gerät verbinden:"
 
 #: pretix/control/templates/pretixcontrol/organizers/device_connect.html:11
 msgid ""
-"Download an app that is compatible with pretix. For example, our check-in "
-"app <strong>pretixSCAN</strong> is available on all major platforms."
+"Download an app that is compatible with ABOUTIX. For example, our check-in "
+"app <strong>ABOUTIX</strong> is available on all major platforms."
 msgstr ""
 "Laden Sie eine App herunter, die mit ABOUTIX kompatibel ist, wie z.B. unsere "
 "Check-in-App <strong>ABOUTIX</strong>."
 
 #: pretix/control/templates/pretixcontrol/organizers/device_connect.html:14
-msgid "Download pretixSCAN"
+msgid "Download ABOUTIX"
 msgstr "ABOUTIX herunterladen"
 
 #: pretix/control/templates/pretixcontrol/organizers/device_connect.html:18
@@ -27402,7 +27401,7 @@ msgstr "Du bist nun Teil des Teams \"{}\"."
 
 #: pretix/control/views/auth.py:296
 #, python-brace-format
-msgid "Welcome to pretix! You are now part of the team \"{}\"."
+msgid "Welcome to ABOUTIX! You are now part of the team \"{}\"."
 msgstr "Willkommen bei ABOUTIX! Du hast jetzt Zugriff auf das Team \"{}\"."
 
 #: pretix/control/views/auth.py:357
@@ -27561,7 +27560,7 @@ msgid "Present – {list}"
 msgstr "Anwesend – {list}"
 
 #: pretix/control/views/dashboards.py:322
-msgid "Welcome to pretix!"
+msgid "Welcome to ABOUTIX!"
 msgstr "Willkommen bei ABOUTIX!"
 
 #: pretix/control/views/dashboards.py:328
@@ -38604,7 +38603,7 @@ msgstr "Kosovo"
 #~ msgid ""
 #~ "Hello,\n"
 #~ "\n"
-#~ "you have been invited to the team of an event that uses pretix for their\n"
+#~ "you have been invited to the team of an event that uses ABOUTIX for their\n"
 #~ "ticket sales.\n"
 #~ "\n"
 #~ "Event: %(event)s\n"
@@ -38616,7 +38615,7 @@ msgstr "Kosovo"
 #~ "\n"
 #~ "Best regards,  \n"
 #~ "\n"
-#~ "Your pretix team\n"
+#~ "Your ABOUTIX team\n"
 #~ msgstr ""
 #~ "Hallo,\n"
 #~ "\n"

@@ -377,11 +377,11 @@ DEFAULTS = {
         'serializer_class': serializers.BooleanField,
         'form_kwargs': dict(
             label=_("Ask for email addresses per ticket"),
-            help_text=_("Normally, pretix asks for one email address per order and the order confirmation will be sent "
+            help_text=_("Normally, ABOUTIX asks for one email address per order and the order confirmation will be sent "
                         "only to that email address. If you enable this option, the system will additionally ask for "
                         "individual email addresses for every personalized ticket. This might be useful if you want to "
                         "obtain individual addresses for every attendee even in case of group orders. However, "
-                        "pretix will send the order confirmation by default only to the one primary email address, not to "
+                        "ABOUTIX will send the order confirmation by default only to the one primary email address, not to "
                         "the per-attendee addresses. You can however enable this in the email settings."),
         )
     },
@@ -2258,7 +2258,7 @@ to your order for {event}.
 You can change your order details and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_resend_all_links': {
@@ -2274,7 +2274,7 @@ The list is as follows:
 
 {orders}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_free_attendee': {
@@ -2290,7 +2290,7 @@ you have been registered for {event} successfully.
 You can view the details and status of your ticket here:
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_send_order_free_attendee': {
@@ -2311,7 +2311,7 @@ no payment is required.
 You can change your order details and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_placed_require_approval': {
@@ -2329,7 +2329,7 @@ be patient and wait for our next email.
 You can change your order details and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_placed': {
@@ -2348,7 +2348,7 @@ of {total_with_currency}. Please complete your payment before {expire_date}.
 You can change your order details and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_attachment_new_order': {
@@ -2395,7 +2395,7 @@ a ticket for {event} has been ordered for you.
 You can view the details and status of your ticket here:
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_changed': {
@@ -2411,7 +2411,7 @@ your order for {event} has been changed.
 You can view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_paid': {
@@ -2429,7 +2429,7 @@ we successfully received your payment for {event}. Thank you!
 You can change your order details and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_send_order_paid_attendee': {
@@ -2449,7 +2449,7 @@ a ticket for {event} that has been ordered for you is now paid.
 You can view the details and status of your ticket here:
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_days_order_expire_warning': {
@@ -2482,7 +2482,7 @@ your payment before {expire_date}.
 You can view the payment information and the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_pending_warning': {
@@ -2499,7 +2499,7 @@ Please keep in mind that you are required to pay before {expire_date}.
 You can view the payment information and the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_incomplete_payment': {
@@ -2519,7 +2519,7 @@ missing additional payment of **{pending_sum}**.
 You can view the payment information and the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_payment_failed': {
@@ -2537,7 +2537,7 @@ Your order is still valid and you can try to pay again using the same or a diffe
 You can retry the payment and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_waiting_list': {
@@ -2570,7 +2570,7 @@ as possible to the next person on the waiting list:
 
 {url_remove}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_canceled': {
@@ -2588,7 +2588,7 @@ your order {code} for {event} has been canceled.
 You can view the details of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_approved': {
@@ -2608,7 +2608,7 @@ You can select a payment method and perform the payment here:
 
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_send_order_approved_attendee': {
@@ -2628,7 +2628,7 @@ we approved a ticket ordered for you for {event}.
 You can view the details and status of your ticket here:
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_approved_free': {
@@ -2645,7 +2645,7 @@ at our event. As you only ordered free products, no payment is required.
 You can change your order details and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_send_order_approved_free_attendee': {
@@ -2665,7 +2665,7 @@ we approved a ticket ordered for you for {event}.
 You can view the details and status of your ticket here:
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_denied': {
@@ -2684,7 +2684,7 @@ You can view the details of your order here:
 
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_text_order_custom_mail': {
@@ -2694,7 +2694,7 @@ Your {event} team"""))  # noqa: W291
 You can change your order details and view the status of your order at
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_order_invoice': {
@@ -2707,7 +2707,7 @@ Your {event} team"""))  # noqa: W291
 
 please find attached a new invoice for order {code} for {event}. This order has been placed by {order_email}.
 
-Best regards,  
+Best regards,
 
 Your {event} team"""))  # noqa: W291
     },
@@ -2732,7 +2732,7 @@ you are registered for {event}.
 If you did not do so already, you can download your ticket here:
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_download_reminder': {
@@ -2748,7 +2748,7 @@ you bought a ticket for {event}.
 If you did not do so already, you can download your ticket here:
 {url}
 
-Best regards,  
+Best regards,
 Your {event} team"""))  # noqa: W291
     },
     'mail_subject_customer_registration': {
@@ -2769,7 +2769,7 @@ This link is valid for one day.
 
 If you did not sign up yourself, please ignore this email.
 
-Best regards,  
+Best regards,
 
 Your {organizer} team"""))  # noqa: W291
     },
@@ -2791,7 +2791,7 @@ This link is valid for one day.
 
 If you did not request this, please ignore this email.
 
-Best regards,  
+Best regards,
 
 Your {organizer} team"""))  # noqa: W291
     },
@@ -2813,7 +2813,7 @@ This link is valid for one day.
 
 If you did not request a new password, please ignore this email.
 
-Best regards,  
+Best regards,
 
 Your {organizer} team"""))  # noqa: W291
     },

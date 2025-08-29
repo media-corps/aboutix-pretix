@@ -209,41 +209,41 @@ var widget_id = makeid(16);
 
 /* Vue Components */
 Vue.component('availbox', {
-    template: ('<div class="pretix-widget-availability-box">'
-        + '<div class="pretix-widget-availability-unavailable"'
+    template: ('<div class="aboutix-widget-availability-box">'
+        + '<div class="aboutix-widget-availability-unavailable"'
         + '     v-if="item.current_unavailability_reason === \'require_voucher\'">'
         + '<small><a :href="voucher_jump_link" v-bind:aria-describedby="aria_labelledby">{{unavailability_reason_message}}</a></small>'
         + '</div>'
-        + '<div class="pretix-widget-availability-unavailable"'
+        + '<div class="aboutix-widget-availability-unavailable"'
         + '     v-else-if="unavailability_reason_message">'
         + '<small>{{unavailability_reason_message}}</small>'
         + '</div>'
-        + '<div class="pretix-widget-availability-unavailable"'
+        + '<div class="aboutix-widget-availability-unavailable"'
         + '     v-else-if="avail[0] < 100 && avail[0] > 10">'
         + strings.reserved
         + '</div>'
-        + '<div class="pretix-widget-availability-gone" '
+        + '<div class="aboutix-widget-availability-gone" '
         + '     v-else-if="avail[0] <= 10">'
         + strings.sold_out
         + '</div>'
-        + '<div class="pretix-widget-waiting-list-link"'
+        + '<div class="aboutix-widget-waiting-list-link"'
         + '     v-if="waiting_list_show && !unavailability_reason_message">'
         + '<a :href="waiting_list_url" target="_blank" @click="$root.open_link_in_frame">' + strings.waiting_list + '</a>'
         + '</div>'
-        + '<div class="pretix-widget-availability-available" v-if="!unavailability_reason_message && avail[0] === 100">'
-        + '<label class="pretix-widget-item-count-single-label pretix-widget-btn-checkbox" v-if="order_max === 1">'
+        + '<div class="aboutix-widget-availability-available" v-if="!unavailability_reason_message && avail[0] === 100">'
+        + '<label class="aboutix-widget-item-count-single-label aboutix-widget-btn-checkbox" v-if="order_max === 1">'
         + '<input ref="quantity" type="checkbox" value="1" :name="input_name"'
         + '       v-bind:aria-label="label_select_item"'
         + '>'
-        + '<span class="pretix-widget-icon-cart" aria-hidden="true"></span> ' + strings.select
+        + '<span class="aboutix-widget-icon-cart" aria-hidden="true"></span> ' + strings.select
         + '</label>'
-        + '<div class="pretix-widget-item-count-group" v-else role="group" v-bind:aria-label="item.name">'
-        + '<button type="button" @click.prevent.stop="on_step" data-step="-1" v-bind:data-controls="\'input_\' + input_name" class="pretix-widget-btn-default pretix-widget-item-count-dec" v-bind:aria-label="dec_label"><span>-</span></button>'
-        + '<input ref="quantity" type="number" inputmode="numeric" pattern="\d*" class="pretix-widget-item-count-multiple" placeholder="0" min="0"'
+        + '<div class="aboutix-widget-item-count-group" v-else role="group" v-bind:aria-label="item.name">'
+        + '<button type="button" @click.prevent.stop="on_step" data-step="-1" v-bind:data-controls="\'input_\' + input_name" class="aboutix-widget-btn-default aboutix-widget-item-count-dec" v-bind:aria-label="dec_label"><span>-</span></button>'
+        + '<input ref="quantity" type="number" inputmode="numeric" pattern="\d*" class="aboutix-widget-item-count-multiple" placeholder="0" min="0"'
         + '       :max="order_max" :name="input_name" :id="\'input_\' + input_name"'
         + '       v-bind:aria-labelledby="aria_labelledby"'
         + '       >'
-        + '<button type="button" @click.prevent.stop="on_step" data-step="1" v-bind:data-controls="\'input_\' + input_name" class="pretix-widget-btn-default pretix-widget-item-count-inc" v-bind:aria-label="inc_label"><span>+</span></button>'
+        + '<button type="button" @click.prevent.stop="on_step" data-step="1" v-bind:data-controls="\'input_\' + input_name" class="aboutix-widget-btn-default aboutix-widget-item-count-inc" v-bind:aria-label="inc_label"><span>+</span></button>'
         + '</div>'
         + '</div>'
         + '</div>'),
@@ -253,7 +253,7 @@ Vue.component('availbox', {
     },
     mounted: function() {
         if (this.$root.itemnum === 1 && (!this.$root.categories[0].items[0].has_variations || this.$root.categories[0].items[0].variations.length < 2) && !this.$root.has_seating_plan ? 1 : 0) {
-            this.$refs.quantity.value = 1;    
+            this.$refs.quantity.value = 1;
             if (this.order_max === 1) {
                 this.$refs.quantity.checked = true;
             }
@@ -326,18 +326,18 @@ Vue.component('availbox', {
     }
 });
 Vue.component('pricebox', {
-    template: ('<div class="pretix-widget-pricebox">'
+    template: ('<div class="aboutix-widget-pricebox">'
         + '<span v-if="!free_price && !original_price" v-html="priceline"></span>'
         + '<span v-if="!free_price && original_price">'
-        + '<del class="pretix-widget-pricebox-original-price" v-bind:aria-label="original_price_aria_label" v-html="original_line"></del> '
-        + '<ins class="pretix-widget-pricebox-new-price" v-bind:aria-label="new_price_aria_label" v-html="priceline"></ins></span>'
+        + '<del class="aboutix-widget-pricebox-original-price" v-bind:aria-label="original_price_aria_label" v-html="original_line"></del> '
+        + '<ins class="aboutix-widget-pricebox-new-price" v-bind:aria-label="new_price_aria_label" v-html="priceline"></ins></span>'
         + '<div v-if="free_price">'
-        + '<span class="pretix-widget-pricebox-currency" :id="price_box_id">{{ $root.currency }}</span> '
-        + '<input type="number" class="pretix-widget-pricebox-price-input" placeholder="0" '
+        + '<span class="aboutix-widget-pricebox-currency" :id="price_box_id">{{ $root.currency }}</span> '
+        + '<input type="number" class="aboutix-widget-pricebox-price-input" placeholder="0" '
         + '       :min="display_price_nonlocalized" :value="suggested_price_nonlocalized" :name="field_name"'
         + '       step="any" v-bind:aria-labelledby="aria_labelledby" v-bind:aria-describedby="price_desc_id">'
         + '</div>'
-        + '<small class="pretix-widget-pricebox-tax" :id="price_desc_id" v-if="price.rate != \'0.00\' && price.gross != \'0.00\'">'
+        + '<small class="aboutix-widget-pricebox-tax" :id="price_desc_id" v-if="price.rate != \'0.00\' && price.gross != \'0.00\'">'
         + '{{ taxline }}'
         + '</small>'
         + '</div>'),
@@ -402,7 +402,7 @@ Vue.component('pricebox', {
             return django.interpolate(strings.new_price, [this.stripHTML(this.priceline)]);
         },
         original_line: function () {
-            return '<span class="pretix-widget-pricebox-currency">' + this.$root.currency + "</span> " + floatformat(parseFloat(this.original_price), 2);
+            return '<span class="aboutix-widget-pricebox-currency">' + this.$root.currency + "</span> " + floatformat(parseFloat(this.original_price), 2);
         },
         priceline: function () {
             if (this.price.gross === "0.00") {
@@ -411,7 +411,7 @@ Vue.component('pricebox', {
                 }
                 return strings.free;
             } else {
-                return '<span class="pretix-widget-pricebox-currency">' + this.$root.currency + "</span> " + this.display_price;
+                return '<span class="aboutix-widget-pricebox-currency">' + this.$root.currency + "</span> " + this.display_price;
             }
         },
         taxline: function () {
@@ -438,15 +438,15 @@ Vue.component('pricebox', {
     }
 });
 Vue.component('variation', {
-    template: ('<div class="pretix-widget-variation" :data-id="variation.id" role="group" v-bind:aria-labelledby="aria_labelledby" v-bind:aria-describedby="variation_desc_id">'
-        + '<div class="pretix-widget-item-row">'
+    template: ('<div class="aboutix-widget-variation" :data-id="variation.id" role="group" v-bind:aria-labelledby="aria_labelledby" v-bind:aria-describedby="variation_desc_id">'
+        + '<div class="aboutix-widget-item-row">'
 
         // Variation description
-        + '<div class="pretix-widget-item-info-col">'
-        + '<div class="pretix-widget-item-title-and-description">'
-        + '<strong :id="variation_label_id" class="pretix-widget-item-title" role="heading" v-bind:aria-level="headingLevel">{{ variation.value }}</strong>'
-        + '<div :id="variation_desc_id" class="pretix-widget-item-description" v-if="variation.description" v-html="variation.description"></div>'
-        + '<p class="pretix-widget-item-meta" '
+        + '<div class="aboutix-widget-item-info-col">'
+        + '<div class="aboutix-widget-item-title-and-description">'
+        + '<strong :id="variation_label_id" class="aboutix-widget-item-title" role="heading" v-bind:aria-level="headingLevel">{{ variation.value }}</strong>'
+        + '<div :id="variation_desc_id" class="aboutix-widget-item-description" v-if="variation.description" v-html="variation.description"></div>'
+        + '<p class="aboutix-widget-item-meta" '
         + '   v-if="!variation.has_variations && variation.avail[1] !== null && variation.avail[0] === 100">'
         + '<small>{{ quota_left_str }}</small>'
         + '</p>'
@@ -454,7 +454,7 @@ Vue.component('variation', {
         + '</div>'
 
         // Price
-        + '<div :id="variation_price_id" class="pretix-widget-item-price-col">'
+        + '<div :id="variation_price_id" class="aboutix-widget-item-price-col">'
         + '<pricebox :price="variation.price" :free_price="item.free_price" :original_price="orig_price" '
         + '          :mandatory_priced_addons="item.mandatory_priced_addons" :suggested_price="variation.suggested_price"'
         + '          :field_name="\'price_\' + item.id + \'_\' + variation.id" v-if="$root.showPrices" :item_id="item.id">'
@@ -463,11 +463,11 @@ Vue.component('variation', {
         + '</div>'
 
         // Availability
-        + '<div class="pretix-widget-item-availability-col">'
+        + '<div class="aboutix-widget-item-availability-col">'
         + '<availbox :item="item" :variation="variation"></availbox>'
         + '</div>'
 
-        + '<div class="pretix-widget-clear"></div>'
+        + '<div class="aboutix-widget-clear"></div>'
         + '</div>'
         + '</div>'),
     props: {
@@ -504,18 +504,18 @@ Vue.component('variation', {
 });
 Vue.component('item', {
     template: ('<div v-bind:class="classObject" :data-id="item.id" role="group" v-bind:aria-labelledby="aria_labelledby" v-bind:aria-describedby="item_desc_id">'
-        + '<div class="pretix-widget-item-row pretix-widget-main-item-row">'
+        + '<div class="aboutix-widget-item-row aboutix-widget-main-item-row">'
 
         // Product description
-        + '<div class="pretix-widget-item-info-col">'
-        + '<a :href="item.picture_fullsize" v-if="item.picture" class="pretix-widget-item-picture-link" @click.prevent.stop="lightbox"><img :src="item.picture" class="pretix-widget-item-picture" :alt="picture_alt_text"></a>'
-        + '<div class="pretix-widget-item-title-and-description">'
-        + '<strong class="pretix-widget-item-title" :id="item_label_id" role="heading" v-bind:aria-level="headingLevel">{{ item.name }}</strong>'
-        + '<div class="pretix-widget-item-description" :id="item_desc_id" v-if="item.description" v-html="item.description"></div>'
-        + '<p class="pretix-widget-item-meta" v-if="item.order_min && item.order_min > 1">'
+        + '<div class="aboutix-widget-item-info-col">'
+        + '<a :href="item.picture_fullsize" v-if="item.picture" class="aboutix-widget-item-picture-link" @click.prevent.stop="lightbox"><img :src="item.picture" class="aboutix-widget-item-picture" :alt="picture_alt_text"></a>'
+        + '<div class="aboutix-widget-item-title-and-description">'
+        + '<strong class="aboutix-widget-item-title" :id="item_label_id" role="heading" v-bind:aria-level="headingLevel">{{ item.name }}</strong>'
+        + '<div class="aboutix-widget-item-description" :id="item_desc_id" v-if="item.description" v-html="item.description"></div>'
+        + '<p class="aboutix-widget-item-meta" v-if="item.order_min && item.order_min > 1">'
         + '<small>{{ min_order_str }}</small>'
         + '</p>'
-        + '<p class="pretix-widget-item-meta" '
+        + '<p class="aboutix-widget-item-meta" '
         + '    v-if="!item.has_variations && item.avail[1] !== null && item.avail[0] === 100">'
         + '<small>{{ quota_left_str }}</small>'
         + '</p>'
@@ -523,23 +523,23 @@ Vue.component('item', {
         + '</div>'
 
         // Price
-        + '<div :id="item_price_id" class="pretix-widget-item-price-col">'
+        + '<div :id="item_price_id" class="aboutix-widget-item-price-col">'
         + '<pricebox :price="item.price" :free_price="item.free_price" v-if="!item.has_variations && $root.showPrices"'
         + '          :mandatory_priced_addons="item.mandatory_priced_addons" :suggested_price="item.suggested_price"'
         + '          :field_name="\'price_\' + item.id" :original_price="item.original_price">'
         + '</pricebox>'
-        + '<div class="pretix-widget-pricebox" v-if="item.has_variations && $root.showPrices" v-html="pricerange"></div>'
+        + '<div class="aboutix-widget-pricebox" v-if="item.has_variations && $root.showPrices" v-html="pricerange"></div>'
         + '<span v-if="!$root.showPrices">&nbsp;</span>'
         + '</div>'
 
         // Availability
-        + '<div class="pretix-widget-item-availability-col">'
-        + '<button type="button" class="pretix-widget-collapse-indicator" v-if="show_toggle" @click.prevent.stop="expand"'
+        + '<div class="aboutix-widget-item-availability-col">'
+        + '<button type="button" class="aboutix-widget-collapse-indicator" v-if="show_toggle" @click.prevent.stop="expand"'
         + '   v-bind:aria-expanded="expanded ? \'true\': \'false\'" v-bind:aria-controls="item.id + \'-variants\'" v-bind:aria-describedby="item_desc_id">{{ variationsToggleLabel }}</button>'
         + '<availbox v-if="!item.has_variations" :item="item"></availbox>'
         + '</div>'
 
-        + '<div class="pretix-widget-clear"></div>'
+        + '<div class="aboutix-widget-clear"></div>'
         + '</div>'
 
         // Variations
@@ -595,15 +595,15 @@ Vue.component('item', {
     computed: {
         classObject: function () {
             return {
-                'pretix-widget-item': true,
-                'pretix-widget-item-with-picture': !!this.item.picture,
-                'pretix-widget-item-with-variations': this.item.has_variations
+                'aboutix-widget-item': true,
+                'aboutix-widget-item-with-picture': !!this.item.picture,
+                'aboutix-widget-item-with-variations': this.item.has_variations
             }
         },
         varClasses: function () {
             return {
-                'pretix-widget-item-variations': true,
-                'pretix-widget-item-variations-expanded': this.expanded,
+                'aboutix-widget-item-variations': true,
+                'aboutix-widget-item-variations-expanded': this.expanded,
             }
         },
         picture_alt_text: function () {
@@ -638,9 +638,9 @@ Vue.component('item', {
                 return django.interpolate(strings.price_from, {
                     'currency': this.$root.currency,
                     'price': floatformat(this.item.min_price, 2)
-                }, true).replace(this.$root.currency, '<span class="pretix-widget-pricebox-currency">' + this.$root.currency + '</span>');
+                }, true).replace(this.$root.currency, '<span class="aboutix-widget-pricebox-currency">' + this.$root.currency + '</span>');
             } else if (this.item.min_price !== this.item.max_price) {
-                return '<span class="pretix-widget-pricebox-currency">' + this.$root.currency + "</span> " 
+                return '<span class="aboutix-widget-pricebox-currency">' + this.$root.currency + "</span> "
                     + floatformat(this.item.min_price, 2) + " – "
                     + floatformat(this.item.max_price, 2);
             } else if (this.item.min_price === "0.00" && this.item.max_price === "0.00") {
@@ -649,7 +649,7 @@ Vue.component('item', {
                 }
                 return strings.free;
             } else {
-                return '<span class="pretix-widget-pricebox-currency">' + this.$root.currency + "</span> " + floatformat(this.item.min_price, 2);
+                return '<span class="aboutix-widget-pricebox-currency">' + this.$root.currency + "</span> " + floatformat(this.item.min_price, 2);
             }
         },
         variationsToggleLabel: function () {
@@ -658,11 +658,11 @@ Vue.component('item', {
     }
 });
 Vue.component('category', {
-    template: ('<div class="pretix-widget-category" :data-id="category.id">'
-        + '<h3 class="pretix-widget-category-name" v-if="category.name">{{ category.name }}</h3>'
-        + '<div class="pretix-widget-category-description" v-if="category.description" v-html="category.description">'
+    template: ('<div class="aboutix-widget-category" :data-id="category.id">'
+        + '<h3 class="aboutix-widget-category-name" v-if="category.name">{{ category.name }}</h3>'
+        + '<div class="aboutix-widget-category-description" v-if="category.description" v-html="category.description">'
         + '</div>'
-        + '<div class="pretix-widget-category-items">'
+        + '<div class="aboutix-widget-category-items">'
         + '<item v-for="item in category.items" :category="category" :item="item" :key="item.id"></item>'
         + '</div>'
         + '</div>'),
@@ -817,19 +817,19 @@ var shared_widget_data = function () {
 };
 
 var shared_loading_fragment = (
-    '<div class="pretix-widget-loading" v-show="$root.loading > 0">'
-    + '<svg width="128" height="128" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path class="pretix-widget-primary-color" d="M1152 896q0-106-75-181t-181-75-181 75-75 181 75 181 181 75 181-75 75-181zm512-109v222q0 12-8 23t-20 13l-185 28q-19 54-39 91 35 50 107 138 10 12 10 25t-9 23q-27 37-99 108t-94 71q-12 0-26-9l-138-108q-44 23-91 38-16 136-29 186-7 28-36 28h-222q-14 0-24.5-8.5t-11.5-21.5l-28-184q-49-16-90-37l-141 107q-10 9-25 9-14 0-25-11-126-114-165-168-7-10-7-23 0-12 8-23 15-21 51-66.5t54-70.5q-27-50-41-99l-183-27q-13-2-21-12.5t-8-23.5v-222q0-12 8-23t19-13l186-28q14-46 39-92-40-57-107-138-10-12-10-24 0-10 9-23 26-36 98.5-107.5t94.5-71.5q13 0 26 10l138 107q44-23 91-38 16-136 29-186 7-28 36-28h222q14 0 24.5 8.5t11.5 21.5l28 184q49 16 90 37l142-107q9-9 24-9 13 0 25 10 129 119 165 170 7 8 7 22 0 12-8 23-15 21-51 66.5t-54 70.5q26 50 41 98l183 28q13 2 21 12.5t8 23.5z"/></svg>'
+    '<div class="aboutix-widget-loading" v-show="$root.loading > 0">'
+    + '<svg width="128" height="128" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path class="aboutix-widget-primary-color" d="M1152 896q0-106-75-181t-181-75-181 75-75 181 75 181 181 75 181-75 75-181zm512-109v222q0 12-8 23t-20 13l-185 28q-19 54-39 91 35 50 107 138 10 12 10 25t-9 23q-27 37-99 108t-94 71q-12 0-26-9l-138-108q-44 23-91 38-16 136-29 186-7 28-36 28h-222q-14 0-24.5-8.5t-11.5-21.5l-28-184q-49-16-90-37l-141 107q-10 9-25 9-14 0-25-11-126-114-165-168-7-10-7-23 0-12 8-23 15-21 51-66.5t54-70.5q-27-50-41-99l-183-27q-13-2-21-12.5t-8-23.5v-222q0-12 8-23t19-13l186-28q14-46 39-92-40-57-107-138-10-12-10-24 0-10 9-23 26-36 98.5-107.5t94.5-71.5q13 0 26 10l138 107q44-23 91-38 16-136 29-186 7-28 36-28h222q14 0 24.5 8.5t11.5 21.5l28 184q49 16 90 37l142-107q9-9 24-9 13 0 25 10 129 119 165 170 7 8 7 22 0 12-8 23-15 21-51 66.5t-54 70.5q26 50 41 98l183 28q13 2 21 12.5t8 23.5z"/></svg>'
     + '</div>'
 );
 
 var shared_iframe_fragment = (
     '<dialog :class="frameClasses" aria-label="'+strings.checkout+'" @close="close" @cancel="cancel">'
-    + '<div class="pretix-widget-frame-loading" v-show="$root.frame_loading">'
-        + '<svg width="256" height="256" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path class="pretix-widget-primary-color" d="M1152 896q0-106-75-181t-181-75-181 75-75 181 75 181 181 75 181-75 75-181zm512-109v222q0 12-8 23t-20 13l-185 28q-19 54-39 91 35 50 107 138 10 12 10 25t-9 23q-27 37-99 108t-94 71q-12 0-26-9l-138-108q-44 23-91 38-16 136-29 186-7 28-36 28h-222q-14 0-24.5-8.5t-11.5-21.5l-28-184q-49-16-90-37l-141 107q-10 9-25 9-14 0-25-11-126-114-165-168-7-10-7-23 0-12 8-23 15-21 51-66.5t54-70.5q-27-50-41-99l-183-27q-13-2-21-12.5t-8-23.5v-222q0-12 8-23t19-13l186-28q14-46 39-92-40-57-107-138-10-12-10-24 0-10 9-23 26-36 98.5-107.5t94.5-71.5q13 0 26 10l138 107q44-23 91-38 16-136 29-186 7-28 36-28h222q14 0 24.5 8.5t11.5 21.5l28 184q49 16 90 37l142-107q9-9 24-9 13 0 25 10 129 119 165 170 7 8 7 22 0 12-8 23-15 21-51 66.5t-54 70.5q26 50 41 98l183 28q13 2 21 12.5t8 23.5z"/></svg>'
+    + '<div class="aboutix-widget-frame-loading" v-show="$root.frame_loading">'
+        + '<svg width="256" height="256" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path class="aboutix-widget-primary-color" d="M1152 896q0-106-75-181t-181-75-181 75-75 181 75 181 181 75 181-75 75-181zm512-109v222q0 12-8 23t-20 13l-185 28q-19 54-39 91 35 50 107 138 10 12 10 25t-9 23q-27 37-99 108t-94 71q-12 0-26-9l-138-108q-44 23-91 38-16 136-29 186-7 28-36 28h-222q-14 0-24.5-8.5t-11.5-21.5l-28-184q-49-16-90-37l-141 107q-10 9-25 9-14 0-25-11-126-114-165-168-7-10-7-23 0-12 8-23 15-21 51-66.5t54-70.5q-27-50-41-99l-183-27q-13-2-21-12.5t-8-23.5v-222q0-12 8-23t19-13l186-28q14-46 39-92-40-57-107-138-10-12-10-24 0-10 9-23 26-36 98.5-107.5t94.5-71.5q13 0 26 10l138 107q44-23 91-38 16-136 29-186 7-28 36-28h222q14 0 24.5 8.5t11.5 21.5l28 184q49 16 90 37l142-107q9-9 24-9 13 0 25 10 129 119 165 170 7 8 7 22 0 12-8 23-15 21-51 66.5t-54 70.5q26 50 41 98l183 28q13 2 21 12.5t8 23.5z"/></svg>'
         + '<p :class="cancelBlockedClasses"><strong>'+strings.cancel_blocked+'</strong></p>'
     + '</div>'
-    + '<div class="pretix-widget-frame-inner" ref="frame-container" v-show="$root.frame_shown">'
-        + '<form class="pretix-widget-frame-close" method="dialog"><button aria-label="'+strings.close_checkout+'" autofocus="autofocus">'
+    + '<div class="aboutix-widget-frame-inner" ref="frame-container" v-show="$root.frame_shown">'
+        + '<form class="aboutix-widget-frame-close" method="dialog"><button aria-label="'+strings.close_checkout+'" autofocus="autofocus">'
             + '<svg alt="'+strings.close+'" height="16" viewBox="0 0 512 512" width="16" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M437.5,386.6L306.9,256l130.6-130.6c14.1-14.1,14.1-36.8,0-50.9c-14.1-14.1-36.8-14.1-50.9,0L256,205.1L125.4,74.5  c-14.1-14.1-36.8-14.1-50.9,0c-14.1,14.1-14.1,36.8,0,50.9L205.1,256L74.5,386.6c-14.1,14.1-14.1,36.8,0,50.9  c14.1,14.1,36.8,14.1,50.9,0L256,306.9l130.6,130.6c14.1,14.1,36.8,14.1,50.9,0C451.5,423.4,451.5,400.6,437.5,386.6z"/></svg>'
         + '</button></form>'
         + '<iframe frameborder="0" width="650" height="650" @load="iframeLoaded" '
@@ -845,27 +845,27 @@ var shared_iframe_fragment = (
 
 var shared_alert_fragment = (
     '<dialog :class="alertClasses" role="alertdialog" v-bind:aria-labelledby="$root.parent.html_id + \'-error-message\'" @close="errorClose">'
-    + '<form class="pretix-widget-alert-box" method="dialog">'
+    + '<form class="aboutix-widget-alert-box" method="dialog">'
     + '<p :id="$root.parent.html_id + \'-error-message\'">{{ $root.error_message }}</p>'
     + '<p><button v-if="$root.error_url_after" value="continue" autofocus v-bind:aria-describedby="$root.parent.html_id + \'-error-message\'">' + strings.continue + '</button>'
     + '<button v-else autofocus v-bind:aria-describedby="$root.parent.html_id + \'-error-message\'">' + strings.close + '</button></p>'
     + '</form>'
     + '<transition name="bounce">'
-    + '<svg v-if="$root.error_message" width="64" height="64" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg" class="pretix-widget-alert-icon"><path style="fill:#ffffff;" d="M 599.86438,303.72882 H 1203.5254 V 1503.4576 H 599.86438 Z" /><path class="pretix-widget-primary-color" d="M896 128q209 0 385.5 103t279.5 279.5 103 385.5-103 385.5-279.5 279.5-385.5 103-385.5-103-279.5-279.5-103-385.5 103-385.5 279.5-279.5 385.5-103zm128 1247v-190q0-14-9-23.5t-22-9.5h-192q-13 0-23 10t-10 23v190q0 13 10 23t23 10h192q13 0 22-9.5t9-23.5zm-2-344l18-621q0-12-10-18-10-8-24-8h-220q-14 0-24 8-10 6-10 18l17 621q0 10 10 17.5t24 7.5h185q14 0 23.5-7.5t10.5-17.5z"/></svg>'
+    + '<svg v-if="$root.error_message" width="64" height="64" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg" class="aboutix-widget-alert-icon"><path style="fill:#ffffff;" d="M 599.86438,303.72882 H 1203.5254 V 1503.4576 H 599.86438 Z" /><path class="aboutix-widget-primary-color" d="M896 128q209 0 385.5 103t279.5 279.5 103 385.5-103 385.5-279.5 279.5-385.5 103-385.5-103-279.5-279.5-103-385.5 103-385.5 279.5-279.5 385.5-103zm128 1247v-190q0-14-9-23.5t-22-9.5h-192q-13 0-23 10t-10 23v190q0 13 10 23t23 10h192q13 0 22-9.5t9-23.5zm-2-344l18-621q0-12-10-18-10-8-24-8h-220q-14 0-24 8-10 6-10 18l17 621q0 10 10 17.5t24 7.5h185q14 0 23.5-7.5t10.5-17.5z"/></svg>'
     + '</transition>'
     + '</dialog>'
 );
 
 var shared_lightbox_fragment = (
     '<dialog :class="lightboxClasses" role="alertdialog" @close="lightboxClose">'
-        + '<div class="pretix-widget-lightbox-loading" v-if="$root.lightbox?.loading">'
-            + '<svg width="256" height="256" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path class="pretix-widget-primary-color" d="M1152 896q0-106-75-181t-181-75-181 75-75 181 75 181 181 75 181-75 75-181zm512-109v222q0 12-8 23t-20 13l-185 28q-19 54-39 91 35 50 107 138 10 12 10 25t-9 23q-27 37-99 108t-94 71q-12 0-26-9l-138-108q-44 23-91 38-16 136-29 186-7 28-36 28h-222q-14 0-24.5-8.5t-11.5-21.5l-28-184q-49-16-90-37l-141 107q-10 9-25 9-14 0-25-11-126-114-165-168-7-10-7-23 0-12 8-23 15-21 51-66.5t54-70.5q-27-50-41-99l-183-27q-13-2-21-12.5t-8-23.5v-222q0-12 8-23t19-13l186-28q14-46 39-92-40-57-107-138-10-12-10-24 0-10 9-23 26-36 98.5-107.5t94.5-71.5q13 0 26 10l138 107q44-23 91-38 16-136 29-186 7-28 36-28h222q14 0 24.5 8.5t11.5 21.5l28 184q49 16 90 37l142-107q9-9 24-9 13 0 25 10 129 119 165 170 7 8 7 22 0 12-8 23-15 21-51 66.5t-54 70.5q26 50 41 98l183 28q13 2 21 12.5t8 23.5z"/></svg>'
+        + '<div class="aboutix-widget-lightbox-loading" v-if="$root.lightbox?.loading">'
+            + '<svg width="256" height="256" viewBox="0 0 1792 1792" xmlns="http://www.w3.org/2000/svg"><path class="aboutix-widget-primary-color" d="M1152 896q0-106-75-181t-181-75-181 75-75 181 75 181 181 75 181-75 75-181zm512-109v222q0 12-8 23t-20 13l-185 28q-19 54-39 91 35 50 107 138 10 12 10 25t-9 23q-27 37-99 108t-94 71q-12 0-26-9l-138-108q-44 23-91 38-16 136-29 186-7 28-36 28h-222q-14 0-24.5-8.5t-11.5-21.5l-28-184q-49-16-90-37l-141 107q-10 9-25 9-14 0-25-11-126-114-165-168-7-10-7-23 0-12 8-23 15-21 51-66.5t54-70.5q-27-50-41-99l-183-27q-13-2-21-12.5t-8-23.5v-222q0-12 8-23t19-13l186-28q14-46 39-92-40-57-107-138-10-12-10-24 0-10 9-23 26-36 98.5-107.5t94.5-71.5q13 0 26 10l138 107q44-23 91-38 16-136 29-186 7-28 36-28h222q14 0 24.5 8.5t11.5 21.5l28 184q49 16 90 37l142-107q9-9 24-9 13 0 25 10 129 119 165 170 7 8 7 22 0 12-8 23-15 21-51 66.5t-54 70.5q26 50 41 98l183 28q13 2 21 12.5t8 23.5z"/></svg>'
         + '</div>'
-        + '<div class="pretix-widget-lightbox-inner" v-if="$root.lightbox">'
-            + '<form class="pretix-widget-lightbox-close" method="dialog"><button aria-label="'+strings.close+'" autofocus="autofocus">'
+        + '<div class="aboutix-widget-lightbox-inner" v-if="$root.lightbox">'
+            + '<form class="aboutix-widget-lightbox-close" method="dialog"><button aria-label="'+strings.close+'" autofocus="autofocus">'
                 + '<svg alt="'+strings.close+'" height="16" viewBox="0 0 512 512" width="16" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M437.5,386.6L306.9,256l130.6-130.6c14.1-14.1,14.1-36.8,0-50.9c-14.1-14.1-36.8-14.1-50.9,0L256,205.1L125.4,74.5  c-14.1-14.1-36.8-14.1-50.9,0c-14.1,14.1-14.1,36.8,0,50.9L205.1,256L74.5,386.6c-14.1,14.1-14.1,36.8,0,50.9  c14.1,14.1,36.8,14.1,50.9,0L256,306.9l130.6,130.6c14.1,14.1,36.8,14.1,50.9,0C451.5,423.4,451.5,400.6,437.5,386.6z"/></svg>'
             + '</button></form>'
-            + '<figure class="pretix-widget-lightbox-image">'
+            + '<figure class="aboutix-widget-lightbox-image">'
                 + '<img :src="$root.lightbox.image" :alt="$root.lightbox.description" @load="lightboxLoaded" ref="lightboxImage" crossorigin>'
                 + '<figcaption v-if="$root.lightbox.description">{{$root.lightbox.description}}</figcaption>'
             + '</figure>'
@@ -874,7 +874,7 @@ var shared_lightbox_fragment = (
 );
 
 Vue.component('pretix-overlay', {
-    template: ('<div class="pretix-widget-overlay">'
+    template: ('<div class="aboutix-widget-overlay">'
         + shared_iframe_fragment
         + shared_alert_fragment
         + shared_lightbox_fragment
@@ -892,20 +892,20 @@ Vue.component('pretix-overlay', {
                     this.$set(newValue, "loading", true);
                 }
                 if (!oldValue) {
-                    this.$el?.querySelector(".pretix-widget-lightbox-holder").showModal();
+                    this.$el?.querySelector(".aboutix-widget-lightbox-holder").showModal();
                 }
             }
         },
         '$root.error_message': function (newValue, oldValue) {
             if (newValue) {
                 if (!oldValue) {
-                    this.$el?.querySelector(".pretix-widget-alert-holder").showModal();
+                    this.$el?.querySelector(".aboutix-widget-alert-holder").showModal();
                 }
             }
         },
         '$root.frame_shown': function (newValue) {
             if (newValue) {
-                var btn = this.$el?.querySelector('.pretix-widget-frame-close button');
+                var btn = this.$el?.querySelector('.aboutix-widget-frame-close button');
                 this.$nextTick(function() {
                     btn.focus();
                 });
@@ -915,28 +915,28 @@ Vue.component('pretix-overlay', {
     computed: {
         frameClasses: function () {
             return {
-                'pretix-widget-frame-holder': true,
-                'pretix-widget-frame-shown': this.$root.frame_shown || this.$root.frame_loading,
-                'pretix-widget-frame-isloading': this.$root.frame_loading,
+                'aboutix-widget-frame-holder': true,
+                'aboutix-widget-frame-shown': this.$root.frame_shown || this.$root.frame_loading,
+                'aboutix-widget-frame-isloading': this.$root.frame_loading,
             };
         },
         alertClasses: function () {
             return {
-                'pretix-widget-alert-holder': true,
-                'pretix-widget-alert-shown': this.$root.error_message,
+                'aboutix-widget-alert-holder': true,
+                'aboutix-widget-alert-shown': this.$root.error_message,
             };
         },
         lightboxClasses: function () {
             return {
-                'pretix-widget-lightbox-holder': true,
-                'pretix-widget-lightbox-shown': this.$root.lightbox,
-                'pretix-widget-lightbox-isloading': this.$root.lightbox?.loading,
+                'aboutix-widget-lightbox-holder': true,
+                'aboutix-widget-lightbox-shown': this.$root.lightbox,
+                'aboutix-widget-lightbox-isloading': this.$root.lightbox?.loading,
             };
         },
         cancelBlockedClasses: function () {
             return {
-                'pretix-widget-visibility-hidden': !this.cancelBlocked,
-            }  
+                'aboutix-widget-visibility-hidden': !this.cancelBlocked,
+            }
         },
     },
     mounted () {
@@ -990,9 +990,9 @@ Vue.component('pretix-overlay', {
             if (this.$root.frame_loading) {
                 e.preventDefault();
                 e.target.addEventListener("animationend", function () {
-                    e.target.classList.remove("pretix-widget-shake-once");
+                    e.target.classList.remove("aboutix-widget-shake-once");
                 }, {once: true});
-                e.target.classList.add("pretix-widget-shake-once");
+                e.target.classList.add("aboutix-widget-shake-once");
                 this.cancelBlocked = true;
             }
         },
@@ -1008,10 +1008,10 @@ Vue.component('pretix-overlay', {
     }
 });
 
-Vue.component('pretix-widget-event-form', {
-    template: ('<div class="pretix-widget-event-form">'
+Vue.component('aboutix-widget-event-form', {
+    template: ('<div class="aboutix-widget-event-form">'
         // Back navigation
-        + '<div class="pretix-widget-event-list-back" v-if="$root.events || $root.weeks || $root.days">'
+        + '<div class="aboutix-widget-event-list-back" v-if="$root.events || $root.weeks || $root.days">'
         + '<a href="#" rel="back" @click.prevent.stop="back_to_list" v-if="!$root.subevent">&lsaquo; '
         + strings['back_to_list']
         + '</a>'
@@ -1021,20 +1021,20 @@ Vue.component('pretix-widget-event-form', {
         + '</div>'
 
         // Event name
-        + '<div class="pretix-widget-event-header" v-if="display_event_info">'
+        + '<div class="aboutix-widget-event-header" v-if="display_event_info">'
         + '<strong role="heading" aria-level="2">{{ $root.name }}</strong>'
         + '</div>'
 
         // Date range
-        + '<div class="pretix-widget-event-details" v-if="display_event_info && $root.date_range">'
+        + '<div class="aboutix-widget-event-details" v-if="display_event_info && $root.date_range">'
         + '{{ $root.date_range }}'
         + '</div>'
 
         // Location
-        + '<div class="pretix-widget-event-location" v-if="display_event_info && $root.location" v-html="$root.location"></div>'
+        + '<div class="aboutix-widget-event-location" v-if="display_event_info && $root.location" v-html="$root.location"></div>'
 
         // Form start
-        + '<div class="pretix-widget-event-description" v-if="display_event_info && $root.frontpage_text" v-html="$root.frontpage_text"></div>'
+        + '<div class="aboutix-widget-event-description" v-if="display_event_info && $root.frontpage_text" v-html="$root.frontpage_text"></div>'
         + '<form method="post" :action="$root.formAction" ref="form" :target="$root.formTarget" @submit="$parent.buy">'
         + '<input type="hidden" name="_voucher_code" :value="$root.voucher_code" v-if="$root.voucher_code">'
         + '<input type="hidden" name="subevent" :value="$root.subevent" />'
@@ -1042,41 +1042,41 @@ Vue.component('pretix-widget-event-form', {
         + '<input v-if="$root.consent_parameter_value" type="hidden" name="consent" :value="$root.consent_parameter_value" />'
 
         // Error message
-        + '<div class="pretix-widget-error-message" v-if="$root.error">{{ $root.error }}</div>'
+        + '<div class="aboutix-widget-error-message" v-if="$root.error">{{ $root.error }}</div>'
 
         // Resume cart
-        + '<div class="pretix-widget-info-message pretix-widget-clickable" v-if="$root.cart_exists">'
+        + '<div class="aboutix-widget-info-message aboutix-widget-clickable" v-if="$root.cart_exists">'
         + '<span :id="id_cart_exists_msg">' + strings['cart_exists'] + '</span>'
-        + '<button @click.prevent.stop="$parent.resume" class="pretix-widget-resume-button" type="button" v-bind:aria-describedby="id_cart_exists_msg">'
+        + '<button @click.prevent.stop="$parent.resume" class="aboutix-widget-resume-button" type="button" v-bind:aria-describedby="id_cart_exists_msg">'
         + strings['resume_checkout']
         + '</button>'
         + '</div>'
 
         // Seating plan
-        + '<div class="pretix-widget-seating-link-wrapper" v-if="this.$root.has_seating_plan">'
-        + '<button class="pretix-widget-seating-link" type="button" @click.prevent.stop="$root.startseating">'
+        + '<div class="aboutix-widget-seating-link-wrapper" v-if="this.$root.has_seating_plan">'
+        + '<button class="aboutix-widget-seating-link" type="button" @click.prevent.stop="$root.startseating">'
         + strings['show_seating']
         + '</button>'
         + '</div>'
 
         // Waiting list for seating plan
-        + '<div class="pretix-widget-seating-waitinglist" v-if="this.$root.has_seating_plan && this.$root.has_seating_plan_waitinglist">'
-        + '<div class="pretix-widget-seating-waitinglist-text">'
+        + '<div class="aboutix-widget-seating-waitinglist" v-if="this.$root.has_seating_plan && this.$root.has_seating_plan_waitinglist">'
+        + '<div class="aboutix-widget-seating-waitinglist-text">'
         + strings['seating_plan_waiting_list']
         + '</div>'
-        + '<div class="pretix-widget-seating-waitinglist-button-wrap">'
-        + '<button class="pretix-widget-seating-waitinglist-button" @click.prevent.stop="$root.startwaiting">'
+        + '<div class="aboutix-widget-seating-waitinglist-button-wrap">'
+        + '<button class="aboutix-widget-seating-waitinglist-button" @click.prevent.stop="$root.startwaiting">'
         + strings['waiting_list']
         + '</button>'
         + '</div>'
-        + '<div class="pretix-widget-clear"></div>'
+        + '<div class="aboutix-widget-clear"></div>'
         + '</div>'
 
         // Actual product list
         + '<category v-for="category in this.$root.categories" :category="category" :key="category.id"></category>'
 
         // Buy button
-        + '<div class="pretix-widget-action" v-if="$root.display_add_to_cart">'
+        + '<div class="aboutix-widget-action" v-if="$root.display_add_to_cart">'
         + '<button v-if="!this.$root.cart_exists || this.is_items_selected" type="submit" v-bind:aria-describedby="id_cart_exists_msg">{{ buy_label }}</button>'
         + '<button v-else @click.prevent.stop="$parent.resume" type="button" v-bind:aria-describedby="id_cart_exists_msg">'
         + strings['resume_checkout']
@@ -1088,17 +1088,17 @@ Vue.component('pretix-widget-event-form', {
         // Voucher form
         + '<form method="get" :action="$root.voucherFormTarget" target="_blank" '
         + '      v-if="$root.vouchers_exist && !$root.disable_vouchers && !$root.voucher_code">'
-        + '<div class="pretix-widget-voucher">'
-        + '<h3 class="pretix-widget-voucher-headline" :id="aria_labelledby">'+ strings['redeem_voucher'] +'</h3>'
-        + '<div v-if="$root.voucher_explanation_text" class="pretix-widget-voucher-text" v-html="$root.voucher_explanation_text"></div>'
-        + '<div class="pretix-widget-voucher-input-wrap">'
-        + '<input :id="id_voucher_input" class="pretix-widget-voucher-input" ref="voucherinput" type="text" v-model="$parent.voucher" name="voucher" placeholder="'+strings.voucher_code+'" v-bind:aria-labelledby="aria_labelledby">'
+        + '<div class="aboutix-widget-voucher">'
+        + '<h3 class="aboutix-widget-voucher-headline" :id="aria_labelledby">'+ strings['redeem_voucher'] +'</h3>'
+        + '<div v-if="$root.voucher_explanation_text" class="aboutix-widget-voucher-text" v-html="$root.voucher_explanation_text"></div>'
+        + '<div class="aboutix-widget-voucher-input-wrap">'
+        + '<input :id="id_voucher_input" class="aboutix-widget-voucher-input" ref="voucherinput" type="text" v-model="$parent.voucher" name="voucher" placeholder="'+strings.voucher_code+'" v-bind:aria-labelledby="aria_labelledby">'
         + '</div>'
         + '<input type="hidden" v-for="p in hiddenParams" :name="p[0]" :value="p[1]" />'
-        + '<div class="pretix-widget-voucher-button-wrap">'
+        + '<div class="aboutix-widget-voucher-button-wrap">'
         + '<button @click="$parent.redeem">' + strings.redeem + '</button>'
         + '</div>'
-        + '<div class="pretix-widget-clear"></div>'
+        + '<div class="aboutix-widget-clear"></div>'
         + '</div>'
         + '</form>'
 
@@ -1203,15 +1203,15 @@ Vue.component('pretix-widget-event-form', {
         calc_items_selected: function () {
             this.is_items_selected = [...this.$refs.form.querySelectorAll("input[type=checkbox], input[type=radio]")].some(function(element) {
                 return element.checked;
-            }) || [...this.$refs.form.querySelectorAll(".pretix-widget-item-count-group input")].some(function(element) {
+            }) || [...this.$refs.form.querySelectorAll(".aboutix-widget-item-count-group input")].some(function(element) {
                 return parseInt(element.value || "0") > 0;
             });
         },
     }
 });
 
-Vue.component('pretix-widget-event-list-filter-field', {
-    template: ('<div class="pretix-widget-event-list-filter-field">'
+Vue.component('aboutix-widget-event-list-filter-field', {
+    template: ('<div class="aboutix-widget-event-list-filter-field">'
         + '<label :for="id">{{ field.label }}</label>'
         + '<select :id="id" :name="field.key" :value="currentValue">'
         + '<option v-for="choice in field.choices" :value="choice[0]">{{ choice[1] }}</option>'
@@ -1231,11 +1231,11 @@ Vue.component('pretix-widget-event-list-filter-field', {
     },
 });
 
-Vue.component('pretix-widget-event-list-filter-form', {
-    template: ('<form ref="filterform" class="pretix-widget-event-list-filter-form" @submit="onSubmit">'
-            + '<fieldset class="pretix-widget-event-list-filter-fieldset">'
+Vue.component('aboutix-widget-event-list-filter-form', {
+    template: ('<form ref="filterform" class="aboutix-widget-event-list-filter-form" @submit="onSubmit">'
+            + '<fieldset class="aboutix-widget-event-list-filter-fieldset">'
                 + '<legend>' + strings.filter_events_by + '</legend>'
-                + '<pretix-widget-event-list-filter-field v-for="field in $root.meta_filter_fields" :field="field" :key="field.key"></pretix-widget-event-list-filter-field>'
+                + '<aboutix-widget-event-list-filter-field v-for="field in $root.meta_filter_fields" :field="field" :key="field.key"></aboutix-widget-event-list-filter-field>'
                 + '<button>' + strings.filter + '</button>'
             + '</fieldset>'
         + '</form>'),
@@ -1257,13 +1257,13 @@ Vue.component('pretix-widget-event-list-filter-form', {
     },
 });
 
-Vue.component('pretix-widget-event-list-entry', {
+Vue.component('aboutix-widget-event-list-entry', {
     template: ('<a href="#" :class="classObject" @click.prevent.stop="select">'
-        + '<div class="pretix-widget-event-list-entry-name">{{ event.name }}</div>'
-        + '<div class="pretix-widget-event-list-entry-date">{{ event.date_range }}</div>'
-        + '<div class="pretix-widget-event-list-entry-location">{{ location }}</div>'  // hidden by css for now, but
+        + '<div class="aboutix-widget-event-list-entry-name">{{ event.name }}</div>'
+        + '<div class="aboutix-widget-event-list-entry-date">{{ event.date_range }}</div>'
+        + '<div class="aboutix-widget-event-list-entry-location">{{ location }}</div>'  // hidden by css for now, but
                                                                                        // used by a few people
-        + '<div class="pretix-widget-event-list-entry-availability"><span>{{ event.availability.text }}</span></div>'
+        + '<div class="aboutix-widget-event-list-entry-availability"><span>{{ event.availability.text }}</span></div>'
         + '</a>'),
     props: {
         event: Object
@@ -1271,11 +1271,11 @@ Vue.component('pretix-widget-event-list-entry', {
     computed: {
         classObject: function () {
             var o = {
-                'pretix-widget-event-list-entry': true
+                'aboutix-widget-event-list-entry': true
             };
-            o['pretix-widget-event-availability-' + this.event.availability.color] = true;
+            o['aboutix-widget-event-availability-' + this.event.availability.color] = true;
             if (this.event.availability.reason) {
-                o['pretix-widget-event-availability-' + this.event.availability.reason] = true;
+                o['aboutix-widget-event-availability-' + this.event.availability.reason] = true;
             }
             return o;
         },
@@ -1295,20 +1295,20 @@ Vue.component('pretix-widget-event-list-entry', {
     }
 });
 
-Vue.component('pretix-widget-event-list', {
-    template: ('<div class="pretix-widget-event-list">'
-        + '<div class="pretix-widget-back" v-if="$root.weeks || $root.parent_stack.length > 0">'
+Vue.component('aboutix-widget-event-list', {
+    template: ('<div class="aboutix-widget-event-list">'
+        + '<div class="aboutix-widget-back" v-if="$root.weeks || $root.parent_stack.length > 0">'
         + '<a href="#" rel="prev" @click.prevent.stop="back_to_calendar">&lsaquo; '
         + strings['back']
         + '</a>'
         + '</div>'
-        + '<div class="pretix-widget-event-header" v-if="display_event_info">'
+        + '<div class="aboutix-widget-event-header" v-if="display_event_info">'
         + '<strong>{{ $root.name }}</strong>'
         + '</div>'
-        + '<div class="pretix-widget-event-description" v-if="display_event_info && $root.frontpage_text" v-html="$root.frontpage_text"></div>'
-        + '<pretix-widget-event-list-filter-form v-if="!$root.disable_filters && $root.meta_filter_fields.length > 0"></pretix-widget-event-list-filter-form>'
-        + '<pretix-widget-event-list-entry v-for="event in $root.events" :event="event" :key="event.url"></pretix-widget-event-list-entry>'
-        + '<p class="pretix-widget-event-list-load-more" v-if="$root.has_more_events"><button @click.prevent.stop="load_more">'+strings.load_more+'</button></p>'
+        + '<div class="aboutix-widget-event-description" v-if="display_event_info && $root.frontpage_text" v-html="$root.frontpage_text"></div>'
+        + '<aboutix-widget-event-list-filter-form v-if="!$root.disable_filters && $root.meta_filter_fields.length > 0"></aboutix-widget-event-list-filter-form>'
+        + '<aboutix-widget-event-list-entry v-for="event in $root.events" :event="event" :key="event.url"></aboutix-widget-event-list-entry>'
+        + '<p class="aboutix-widget-event-list-load-more" v-if="$root.has_more_events"><button @click.prevent.stop="load_more">'+strings.load_more+'</button></p>'
         + '</div>'),
     computed: {
         display_event_info: function () {
@@ -1344,13 +1344,13 @@ Vue.component('pretix-widget-event-list', {
     }
 });
 
-Vue.component('pretix-widget-event-calendar-event', {
+Vue.component('aboutix-widget-event-calendar-event', {
     template: ('<a href="#" :class="classObject" @click.prevent.stop="select" v-bind:aria-describedby="describedby">'
-        + '<strong class="pretix-widget-event-calendar-event-name">'
+        + '<strong class="aboutix-widget-event-calendar-event-name">'
         + '{{ event.name }}'
         + '</strong>'
-        + '<div class="pretix-widget-event-calendar-event-date" v-if="!event.continued && event.time">{{ event.time }}</div>'
-        + '<div class="pretix-widget-event-calendar-event-availability" v-if="!event.continued && event.availability.text">{{ event.availability.text }}</div>'
+        + '<div class="aboutix-widget-event-calendar-event-date" v-if="!event.continued && event.time">{{ event.time }}</div>'
+        + '<div class="aboutix-widget-event-calendar-event-availability" v-if="!event.continued && event.availability.text">{{ event.availability.text }}</div>'
         + '</a>'),
     props: {
         event: Object,
@@ -1359,11 +1359,11 @@ Vue.component('pretix-widget-event-calendar-event', {
     computed: {
         classObject: function () {
             var o = {
-                'pretix-widget-event-calendar-event': true
+                'aboutix-widget-event-calendar-event': true
             };
-            o['pretix-widget-event-availability-' + this.event.availability.color] = true;
+            o['aboutix-widget-event-availability-' + this.event.availability.color] = true;
             if (this.event.availability.reason) {
-                o['pretix-widget-event-availability-' + this.event.availability.reason] = true;
+                o['aboutix-widget-event-availability-' + this.event.availability.reason] = true;
             }
             return o
         }
@@ -1380,13 +1380,13 @@ Vue.component('pretix-widget-event-calendar-event', {
     }
 });
 
-Vue.component('pretix-widget-event-week-cell', {
+Vue.component('aboutix-widget-event-week-cell', {
     template: ('<div :class="classObject" @click.prevent.stop="selectDay">'
-        + '<div class="pretix-widget-event-calendar-day" v-if="day" :id="id">'
+        + '<div class="aboutix-widget-event-calendar-day" v-if="day" :id="id">'
         + '{{ dayhead }}'
         + '</div>'
-        + '<div class="pretix-widget-event-calendar-events" v-if="day">'
-        + '<pretix-widget-event-calendar-event v-for="e in day.events" :event="e" :describedby="id"></pretix-widget-event-calendar-event>'
+        + '<div class="aboutix-widget-event-calendar-events" v-if="day">'
+        + '<aboutix-widget-event-calendar-event v-for="e in day.events" :event="e" :describedby="id"></aboutix-widget-event-calendar-event>'
         + '</div>'
         + '</div>'),
     props: {
@@ -1424,7 +1424,7 @@ Vue.component('pretix-widget-event-week-cell', {
         classObject: function () {
             var o = {};
             if (this.day && this.day.events.length > 0) {
-                o['pretix-widget-has-events'] = true;
+                o['aboutix-widget-has-events'] = true;
                 var best = 'red';
                 var all_low = true;
                 for (var i = 0; i < this.day.events.length; i++) {
@@ -1438,9 +1438,9 @@ Vue.component('pretix-widget-event-week-cell', {
                         best = 'orange'
                     }
                 }
-                o['pretix-widget-day-availability-' + best] = true;
+                o['aboutix-widget-day-availability-' + best] = true;
                 if (best === 'green' && all_low) {
-                    o['pretix-widget-day-availability-low'] = true;
+                    o['aboutix-widget-day-availability-low'] = true;
                 }
             }
             return o
@@ -1448,13 +1448,13 @@ Vue.component('pretix-widget-event-week-cell', {
     }
 });
 
-Vue.component('pretix-widget-event-calendar-cell', {
+Vue.component('aboutix-widget-event-calendar-cell', {
     template: ('<td :class="classObject" :role="role" :tabindex="tabindex" v-bind:aria-label="date">'
-        + '<div class="pretix-widget-event-calendar-day" v-if="day" v-bind:aria-label="date">'
+        + '<div class="aboutix-widget-event-calendar-day" v-if="day" v-bind:aria-label="date">'
         + '{{ daynum }}'
         + '</div>'
-        + '<div class="pretix-widget-event-calendar-events" v-if="day">'
-        + '<pretix-widget-event-calendar-event v-for="e in day.events" :event="e"></pretix-widget-event-calendar-event>'
+        + '<div class="aboutix-widget-event-calendar-events" v-if="day">'
+        + '<aboutix-widget-event-calendar-event v-for="e in day.events" :event="e"></aboutix-widget-event-calendar-event>'
         + '</div>'
         + '</td>'),
     props: {
@@ -1525,7 +1525,7 @@ Vue.component('pretix-widget-event-calendar-cell', {
         classObject: function () {
             var o = {};
             if (this.day && this.day.events.length > 0) {
-                o['pretix-widget-has-events'] = true;
+                o['aboutix-widget-has-events'] = true;
                 var best = 'red';
                 var all_low = true;
                 for (var i = 0; i < this.day.events.length; i++) {
@@ -1539,9 +1539,9 @@ Vue.component('pretix-widget-event-calendar-cell', {
                         best = 'orange'
                     }
                 }
-                o['pretix-widget-day-availability-' + best] = true;
+                o['aboutix-widget-day-availability-' + best] = true;
                 if (best === 'green' && all_low) {
-                    o['pretix-widget-day-availability-low'] = true;
+                    o['aboutix-widget-day-availability-low'] = true;
                 }
             }
             return o
@@ -1549,47 +1549,47 @@ Vue.component('pretix-widget-event-calendar-cell', {
     }
 });
 
-Vue.component('pretix-widget-event-calendar-row', {
+Vue.component('aboutix-widget-event-calendar-row', {
     template: ('<tr>'
-        + '<pretix-widget-event-calendar-cell v-for="d in week" :day="d"></pretix-widget-event-calendar-cell>'
+        + '<aboutix-widget-event-calendar-cell v-for="d in week" :day="d"></aboutix-widget-event-calendar-cell>'
         + '</tr>'),
     props: {
         week: Array
     },
 });
 
-Vue.component('pretix-widget-event-calendar', {
-    template: ('<div class="pretix-widget-event-calendar" ref="calendar">'
+Vue.component('aboutix-widget-event-calendar', {
+    template: ('<div class="aboutix-widget-event-calendar" ref="calendar">'
 
         // Back navigation
-        + '<div class="pretix-widget-back" v-if="$root.events !== undefined">'
+        + '<div class="aboutix-widget-back" v-if="$root.events !== undefined">'
         + '<a href="#" @click.prevent.stop="back_to_list" role="button">&lsaquo; '
         + strings['back']
         + '</a>'
         + '</div>'
 
         // Headline
-        + '<div class="pretix-widget-event-header" v-if="display_event_info">'
+        + '<div class="aboutix-widget-event-header" v-if="display_event_info">'
         + '<strong>{{ $root.name }}</strong>'
         + '</div>'
-        + '<div class="pretix-widget-event-description" v-if="display_event_info && $root.frontpage_text" v-html="$root.frontpage_text"></div>'
+        + '<div class="aboutix-widget-event-description" v-if="display_event_info && $root.frontpage_text" v-html="$root.frontpage_text"></div>'
 
         // Filter
-        + '<pretix-widget-event-list-filter-form v-if="!$root.disable_filters && $root.meta_filter_fields.length > 0"></pretix-widget-event-list-filter-form>'
+        + '<aboutix-widget-event-list-filter-form v-if="!$root.disable_filters && $root.meta_filter_fields.length > 0"></aboutix-widget-event-list-filter-form>'
 
         // Calendar navigation
-        + '<div class="pretix-widget-event-calendar-head">'
-        + '<a class="pretix-widget-event-calendar-previous-month" href="#" @click.prevent.stop="prevmonth">&laquo; '
+        + '<div class="aboutix-widget-event-calendar-head">'
+        + '<a class="aboutix-widget-event-calendar-previous-month" href="#" @click.prevent.stop="prevmonth">&laquo; '
         + strings['previous_month']
         + '</a> '
         + '<strong :id="aria_labelledby">{{ monthname }}</strong> '
-        + '<a class="pretix-widget-event-calendar-next-month" href="#" @click.prevent.stop="nextmonth">'
+        + '<a class="aboutix-widget-event-calendar-next-month" href="#" @click.prevent.stop="nextmonth">'
         + strings['next_month']
         + ' &raquo;</a>'
         + '</div>'
 
         // Calendar
-        + '<table class="pretix-widget-event-calendar-table" :id="id" tabindex="0" v-bind:aria-labelledby="aria_labelledby">'
+        + '<table class="aboutix-widget-event-calendar-table" :id="id" tabindex="0" v-bind:aria-labelledby="aria_labelledby">'
         + '<thead>'
         + '<tr>'
         + '<th aria-label="' + strings['days']['MONDAY'] + '">' + strings['days']['MO'] + '</th>'
@@ -1602,7 +1602,7 @@ Vue.component('pretix-widget-event-calendar', {
         + '</tr>'
         + '</thead>'
         + '<tbody>'
-        + '<pretix-widget-event-calendar-row v-for="week in $root.weeks" :week="week"></pretix-widget-event-calendar-row>'
+        + '<aboutix-widget-event-calendar-row v-for="week in $root.weeks" :week="week"></aboutix-widget-event-calendar-row>'
         + '</tbody>'
         + '</table>'
         + '</div>'),
@@ -1654,40 +1654,40 @@ Vue.component('pretix-widget-event-calendar', {
     },
 });
 
-Vue.component('pretix-widget-event-week-calendar', {
-    template: ('<div class="pretix-widget-event-calendar pretix-widget-event-week-calendar" ref="weekcalendar">'
+Vue.component('aboutix-widget-event-week-calendar', {
+    template: ('<div class="aboutix-widget-event-calendar aboutix-widget-event-week-calendar" ref="weekcalendar">'
         // Back navigation
-        + '<div class="pretix-widget-back" v-if="$root.events !== undefined">'
+        + '<div class="aboutix-widget-back" v-if="$root.events !== undefined">'
         + '<a href="#" @click.prevent.stop="back_to_list" role="button">&lsaquo; '
         + strings['back']
         + '</a>'
         + '</div>'
 
         // Event header
-        + '<div class="pretix-widget-event-header" v-if="display_event_info">'
+        + '<div class="aboutix-widget-event-header" v-if="display_event_info">'
         + '<strong>{{ $root.name }}</strong>'
         + '</div>'
 
         // Filter
-        + '<pretix-widget-event-list-filter-form v-if="!$root.disable_filters && $root.meta_filter_fields.length > 0"></pretix-widget-event-list-filter-form>'
+        + '<aboutix-widget-event-list-filter-form v-if="!$root.disable_filters && $root.meta_filter_fields.length > 0"></aboutix-widget-event-list-filter-form>'
 
         // Calendar navigation
-        + '<div class="pretix-widget-event-description" v-if="$root.frontpage_text && display_event_info" v-html="$root.frontpage_text"></div>'
-        + '<div class="pretix-widget-event-calendar-head">'
-        + '<a class="pretix-widget-event-calendar-previous-month" href="#" @click.prevent.stop="prevweek" role="button">&laquo; '
+        + '<div class="aboutix-widget-event-description" v-if="$root.frontpage_text && display_event_info" v-html="$root.frontpage_text"></div>'
+        + '<div class="aboutix-widget-event-calendar-head">'
+        + '<a class="aboutix-widget-event-calendar-previous-month" href="#" @click.prevent.stop="prevweek" role="button">&laquo; '
         + strings['previous_week']
         + '</a> '
         + '<strong>{{ weekname }}</strong> '
-        + '<a class="pretix-widget-event-calendar-next-month" href="#" @click.prevent.stop="nextweek" role="button">'
+        + '<a class="aboutix-widget-event-calendar-next-month" href="#" @click.prevent.stop="nextweek" role="button">'
         + strings['next_week']
         + ' &raquo;</a>'
         + '</div>'
 
         // Actual calendar
-        + '<div class="pretix-widget-event-week-table" :id="id" tabindex="0" v-bind:aria-label="weekname">'
-        + '<div class="pretix-widget-event-week-col" v-for="d in $root.days">'
-        + '<pretix-widget-event-week-cell :day="d">'
-        + '</pretix-widget-event-week-cell>'
+        + '<div class="aboutix-widget-event-week-table" :id="id" tabindex="0" v-bind:aria-label="weekname">'
+        + '<div class="aboutix-widget-event-week-col" v-for="d in $root.days">'
+        + '<aboutix-widget-event-week-cell :day="d">'
+        + '</aboutix-widget-event-week-cell>'
         + '</div>'
         + '</div>'
 
@@ -1740,20 +1740,20 @@ Vue.component('pretix-widget-event-week-calendar', {
     },
 });
 
-Vue.component('pretix-widget', {
-    template: ('<div class="pretix-widget-wrapper" ref="wrapper" tabindex="0" role="article" v-bind:aria-label="$root.name">'
+Vue.component('aboutix-widget', {
+    template: ('<div class="aboutix-widget-wrapper" ref="wrapper" tabindex="0" role="article" v-bind:aria-label="$root.name">'
         + '<div :class="classObject">'
         + shared_loading_fragment
-        + '<div class="pretix-widget-error-message" v-if="$root.error && $root.view !== \'event\'">{{ $root.error }}</div>'
-        + '<div class="pretix-widget-error-action" v-if="$root.error && $root.connection_error"><a :href="$root.newTabTarget" class="pretix-widget-button" target="_blank">'
+        + '<div class="aboutix-widget-error-message" v-if="$root.error && $root.view !== \'event\'">{{ $root.error }}</div>'
+        + '<div class="aboutix-widget-error-action" v-if="$root.error && $root.connection_error"><a :href="$root.newTabTarget" class="aboutix-widget-button" target="_blank">'
         + strings['open_new_tab']
         + '</a></div>'
-        + '<pretix-widget-event-form ref="formcomp" v-if="$root.view === \'event\'"></pretix-widget-event-form>'
-        + '<pretix-widget-event-list v-if="$root.view === \'events\'"></pretix-widget-event-list>'
-        + '<pretix-widget-event-calendar v-if="$root.view === \'weeks\'"></pretix-widget-event-calendar>'
-        + '<pretix-widget-event-week-calendar v-if="$root.view === \'days\'"></pretix-widget-event-week-calendar>'
-        + '<div class="pretix-widget-clear"></div>'
-        + '<div class="pretix-widget-attribution" v-if="$root.poweredby" v-html="$root.poweredby">'
+        + '<aboutix-widget-event-form ref="formcomp" v-if="$root.view === \'event\'"></aboutix-widget-event-form>'
+        + '<aboutix-widget-event-list v-if="$root.view === \'events\'"></aboutix-widget-event-list>'
+        + '<aboutix-widget-event-calendar v-if="$root.view === \'weeks\'"></aboutix-widget-event-calendar>'
+        + '<aboutix-widget-event-week-calendar v-if="$root.view === \'days\'"></aboutix-widget-event-week-calendar>'
+        + '<div class="aboutix-widget-clear"></div>'
+        + '<div class="aboutix-widget-attribution" v-if="$root.poweredby" v-html="$root.poweredby">'
         + '</div>'
         + '</div>'
         + '</div>'
@@ -1782,17 +1782,17 @@ Vue.component('pretix-widget', {
     computed: {
         classObject: function () {
             return {
-                'pretix-widget': true,
-                'pretix-widget-mobile': this.mobile,
-                'pretix-widget-use-custom-spinners': true,
+                'aboutix-widget': true,
+                'aboutix-widget-mobile': this.mobile,
+                'aboutix-widget-use-custom-spinners': true,
             };
         }
     }
 });
 
 Vue.component('pretix-button', {
-    template: ('<div class="pretix-widget-wrapper">'
-        + '<div class="pretix-widget-button-container">'
+    template: ('<div class="aboutix-widget-wrapper">'
+        + '<div class="aboutix-widget-button-container">'
         + '<form :method="$root.formMethod" :action="$root.formAction" ref="form" :target="$root.formTarget">'
         + '<input type="hidden" name="_voucher_code" :value="$root.voucher_code" v-if="$root.voucher_code">'
         + '<input type="hidden" name="voucher" :value="$root.voucher_code" v-if="$root.voucher_code">'
@@ -1803,7 +1803,7 @@ Vue.component('pretix-button', {
         + '<input type="hidden" v-for="item in $root.items" :name="item.item" :value="item.count" />'
         + '<button class="pretix-button" @click="buy" v-html="$root.button_text"></button>'
         + '</form>'
-        + '<div class="pretix-widget-clear"></div>'
+        + '<div class="aboutix-widget-clear"></div>'
         + '</div>'
         + '</div>'
         + '</div>'
@@ -2209,7 +2209,7 @@ var create_overlay = function (app) {
                 this.$el.querySelector("iframe").src = newValue || "about:blank";
             },
             frame_loading: function (newValue) {
-                var dialog = this.$el?.querySelector('dialog.pretix-widget-frame-holder');
+                var dialog = this.$el?.querySelector('dialog.aboutix-widget-frame-holder');
                 if (newValue) {
                     if (!dialog.open) {
                         dialog.showModal();
@@ -2282,8 +2282,8 @@ var create_widget = function (element, html_id=null) {
     });
     var observerOptions = { attributes: true };
 
-    if (element.tagName !== "pretix-widget") {
-        element.innerHTML = "<pretix-widget></pretix-widget>";
+    if (element.tagName !== "aboutix-widget") {
+        element.innerHTML = "<aboutix-widget></aboutix-widget>";
         // we need to watch the container as well as the replaced root-node (see mounted())
         observer.observe(element, observerOptions);
     }
@@ -2328,7 +2328,7 @@ var create_widget = function (element, html_id=null) {
                 display_add_to_cart: false,
                 widget_data: widget_data,
                 loading: 1,
-                widget_id: 'pretix-widget-' + widget_id,
+                widget_id: 'aboutix-widget-' + widget_id,
                 html_id: html_id,
                 vouchers_exist: false,
                 disable_vouchers: disable_vouchers,
@@ -2427,7 +2427,7 @@ var create_button = function (element, html_id=null) {
                 filter: null,
                 frame_dismissed: false,
                 widget_data: widget_data,
-                widget_id: 'pretix-widget-' + widget_id,
+                widget_id: 'aboutix-widget-' + widget_id,
                 html_id: html_id,
                 button_text: button_text
             }
@@ -2456,14 +2456,14 @@ window.PretixWidget.addCloseListener = function (f) {
     window.PretixWidget._closed.push(f);
 }
 window.PretixWidget.buildWidgets = function () {
-    document.createElement("pretix-widget");
+    document.createElement("aboutix-widget");
     document.createElement("pretix-button");
     docReady(function () {
-        var widgets = document.querySelectorAll("pretix-widget, div.pretix-widget-compat");
+        var widgets = document.querySelectorAll("aboutix-widget, div.aboutix-widget-compat");
         var wlength = widgets.length;
         for (var i = 0; i < wlength; i++) {
             var widget = widgets[i];
-            widgetlist.push(create_widget(widget, widget.id || "pretix-widget-"+i));
+            widgetlist.push(create_widget(widget, widget.id || "aboutix-widget-"+i));
         }
 
         var buttons = document.querySelectorAll("pretix-button, div.pretix-button-compat");
@@ -2486,7 +2486,7 @@ window.PretixWidget.open = function (target_url, voucher, subevent, items, widge
     }
     var root = document.createElement("div");
     document.body.appendChild(root);
-    root.classList.add("pretix-widget-hidden");
+    root.classList.add("aboutix-widget-hidden");
     root.innerHTML = "<pretix-button ref='btn'></pretix-button>";
     var app = new Vue({
         el: root,
@@ -2503,7 +2503,7 @@ window.PretixWidget.open = function (target_url, voucher, subevent, items, widge
                 filter: null,
                 frame_dismissed: false,
                 widget_data: all_widget_data,
-                widget_id: 'pretix-widget-' + widget_id,
+                widget_id: 'aboutix-widget-' + widget_id,
                 button_text: ""
             }
         },

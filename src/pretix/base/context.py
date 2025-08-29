@@ -74,7 +74,7 @@ def contextprocessor(request):
     try:
         ctx['poweredby'] = get_powered_by(request, safelink=True)
     except Exception:
-        ctx['poweredby'] = '<a href="https://aboutix.de/" target="_blank" rel="noopener">powered by pretix</a>'
+        ctx['poweredby'] = '<a href="https://aboutix.de/" target="_blank" rel="noopener">powered by ABOUTIX</a>'
     if settings.DEBUG and 'runserver' not in sys.argv:
         ctx['debug_warning'] = True
     elif 'runserver' in sys.argv:
