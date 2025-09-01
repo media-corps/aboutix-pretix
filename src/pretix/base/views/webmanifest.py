@@ -42,8 +42,8 @@ def webmanifest(request):
             "type": "image/png"
         }
     ],
-    "theme_color": "#3b1c4a",
-    "background_color": "#3b1c4a",
+    "theme_color": "#121a48",
+    "background_color": "#121a48",
     "display": "standalone"
 }""" % (
             static('pretixbase/img/icons/android-chrome-192x192.png'),

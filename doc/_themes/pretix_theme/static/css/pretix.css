@@ -3215,7 +3215,7 @@ a .fa, a .wy-menu-vertical li span.toctree-expand, .wy-menu-vertical li a span.t
 }
 
 .wy-alert.wy-alert-neutral a, .rst-content .wy-alert-neutral.note a, .rst-content .wy-alert-neutral.attention a, .rst-content .wy-alert-neutral.caution a, .rst-content .wy-alert-neutral.danger a, .rst-content .wy-alert-neutral.error a, .rst-content .wy-alert-neutral.hint a, .rst-content .wy-alert-neutral.important a, .rst-content .wy-alert-neutral.tip a, .rst-content .wy-alert-neutral.warning a, .rst-content .wy-alert-neutral.seealso a, .rst-content .wy-alert-neutral.admonition-todo a {
-    color: #3b1c4a
+    color: #121a48
 }
 
 .wy-alert p:last-child, .rst-content .note p:last-child, .rst-content .attention p:last-child, .rst-content .caution p:last-child, .rst-content .danger p:last-child, .rst-content .error p:last-child, .rst-content .hint p:last-child, .rst-content .important p:last-child, .rst-content .tip p:last-child, .rst-content .warning p:last-child, .rst-content .seealso p:last-child, .rst-content .admonition-todo p:last-child {
@@ -3252,7 +3252,7 @@ a .fa, a .wy-menu-vertical li span.toctree-expand, .wy-menu-vertical li a span.t
 }
 
 .wy-tray-container li.wy-tray-item-info {
-    background: #3b1c4a
+    background: #121a48
 }
 
 .wy-tray-container li.wy-tray-item-warning {
@@ -3390,7 +3390,7 @@ button[disabled] {
 }
 
 .btn-info {
-    background-color: #3b1c4a !important
+    background-color: #121a48 !important
 }
 
 .btn-info:hover {
@@ -3445,7 +3445,7 @@ button[disabled] {
 
 .btn-link {
     background-color: transparent !important;
-    color: #3b1c4a;
+    color: #121a48;
     box-shadow: none;
     border-color: transparent !important
 }
@@ -3518,7 +3518,7 @@ button[disabled] {
 }
 
 .wy-dropdown-menu > dd > a:hover {
-    background: #3b1c4a;
+    background: #121a48;
     color: #fff
 }
 
@@ -3567,7 +3567,7 @@ button[disabled] {
 }
 
 .wy-dropdown.wy-dropdown-bubble .wy-dropdown-menu a:hover {
-    background: #3b1c4a;
+    background: #121a48;
     color: #fff
 }
 
@@ -4048,7 +4048,7 @@ input[type="radio"][disabled], input[type="checkbox"][disabled] {
 }
 
 .wy-inline-validate.wy-inline-validate-info .wy-input-context {
-    color: #3b1c4a
+    color: #121a48
 }
 
 .rotate-90 {
@@ -4366,7 +4366,7 @@ a.wy-text-warning:hover {
 }
 
 .wy-text-info {
-    color: #3b1c4a !important
+    color: #121a48 !important
 }
 
 a.wy-text-info:hover {
@@ -5145,7 +5145,7 @@ div[class^='highlight'] pre {
     padding: .809em;
     margin-bottom: .809em;
     z-index: 200;
-    background-color: #3b1c4a;
+    background-color: #121a48;
     text-align: center;
     padding: .809em;
     display: block;
@@ -5164,7 +5164,7 @@ div[class^='highlight'] pre {
     margin: auto auto .809em auto;
     height: 45px;
     width: 45px;
-    background-color: #3b1c4a;
+    background-color: #121a48;
     border-radius: 100%
 }
 
@@ -5280,7 +5280,7 @@ div.version {
 
 .wy-nav-top {
     display: none;
-    background: #3b1c4a;
+    background: #121a48;
     color: #fff;
     padding: .4045em .809em;
     position: relative;
@@ -5308,7 +5308,7 @@ div.version {
     margin-right: 12px;
     height: 45px;
     width: 45px;
-    background-color: #3b1c4a;
+    background-color: #121a48;
     padding: 5px;
     border-radius: 100%
 }
@@ -5494,7 +5494,7 @@ footer span.commit code, footer span.commit .rst-content tt, .rst-content footer
 }
 
 .rst-versions a {
-    color: #3b1c4a;
+    color: #121a48;
     text-decoration: none
 }
 
@@ -5837,7 +5837,7 @@ footer span.commit code, footer span.commit .rst-content tt, .rst-content footer
 }
 
 .rst-content a tt, .rst-content a tt, .rst-content a code {
-    color: #3b1c4a
+    color: #121a48
 }
 
 .rst-content dl {
@@ -5866,7 +5866,7 @@ footer span.commit code, footer span.commit .rst-content tt, .rst-content footer
     font-size: 90%;
     line-height: normal;
     background: #e7f2fa;
-    color: #3b1c4a;
+    color: #121a48;
     border-top: solid 3px #6ab0de;
     padding: 6px;
     position: relative

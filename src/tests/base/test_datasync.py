@@ -71,7 +71,7 @@ def event():
             item=ticket, variation=None,
             price=Decimal("23.00"), attendee_name_parts={'_scheme': 'given_family', 'given_name': "Alice", 'family_name': "Anonymous"}, positionid=1
         )
-        op1.answers.create(question=question, answer="#3b1c4a")
+        op1.answers.create(question=question, answer="#121a48")
         op1.answers.create(question=question2, answer="vegan").options.set([option2])
         op2 = o1.positions.create(
             item=ticket, variation=None,
@@ -127,7 +127,7 @@ def expected_sync_result_with_associations():
                 'firstname': 'Alice',
                 'lastname': 'Anonymous',
                 'status': 'pending',
-                'fav_color': '#3b1c4a',
+                'fav_color': '#121a48',
                 'food': 'VEGAN',
                 'links': [],
             },
