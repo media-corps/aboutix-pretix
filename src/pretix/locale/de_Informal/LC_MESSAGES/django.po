@@ -12359,10 +12359,10 @@ msgstr "Favicon"
 
 #: pretix/base/settings.py:3059
 msgid ""
-"If you provide a favicon, we will show it instead of the default pretix "
+"If you provide a favicon, we will show it instead of the default ABOUTIX "
 "icon. We recommend a size of at least 200x200px to accommodate most devices."
 msgstr ""
-"Wenn du ein Favicon hochlädst, wird dieses statt des pretix-Logos verwendet. "
+"Wenn du ein Favicon hochlädst, wird dieses statt des ABOUTIX-Logos verwendet. "
 "Wir empfehlen eine Auflösung von 200x200px um alle Endgeräte abzudecken."
 
 #: pretix/base/settings.py:3075
@@ -24811,14 +24811,14 @@ msgstr ""
 
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:172
 msgid ""
-"pretix itself only ever sets cookies that are required to provide the "
+"ABOUTIX itself only ever sets cookies that are required to provide the "
 "service requested by the user or to maintain an appropriate level of "
-"security. Therefore, cookies set by pretix itself do not require consent in "
+"security. Therefore, cookies set by ABOUTIX itself do not require consent in "
 "all jurisdictions that we are aware of."
 msgstr ""
-"pretix selbst verwendet nur Cookies, die essentiell sind, um die Leistungen "
-"von pretix technisch mit einem angemessenen Sicherheitsniveau umzusetzen. "
-"Die von pretix gesetzten Cookies erfordern daher in den uns bekannten "
+"ABOUTIX selbst verwendet nur Cookies, die essentiell sind, um die Leistungen "
+"von ABOUTIX technisch mit einem angemessenen Sicherheitsniveau umzusetzen. "
+"Die von ABOUTIX gesetzten Cookies erfordern daher in den uns bekannten "
 "Jurisdiktionen keine Einwilligung."
 
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:180

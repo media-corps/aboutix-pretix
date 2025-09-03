@@ -30,7 +30,7 @@ from pretix.base.settings import GlobalSettingsObject
 from pretix.base.templatetags.safelink import safelink as sl
 
 
-def get_powered_by(request, safelink=True):
+def get_powered_by(request, safelink=False):
     gs = GlobalSettingsObject()
     d = gs.settings.license_check_input
     if d.get('poweredby_name'):
@@ -72,7 +72,7 @@ def contextprocessor(request):
         'rtl': getattr(request, 'LANGUAGE_CODE', 'en') in settings.LANGUAGES_RTL,
     }
     try:
-        ctx['poweredby'] = get_powered_by(request, safelink=True)
+        ctx['poweredby'] = get_powered_by(request, safelink=False)
     except Exception:
         ctx['poweredby'] = '<a href="https://aboutix.de/" target="_blank" rel="noopener">powered by ABOUTIX</a>'
     if settings.DEBUG and 'runserver' not in sys.argv:
