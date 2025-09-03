@@ -31,7 +31,7 @@ class PretixdroidApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Old check-in device API")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         visible = False
         restricted = True

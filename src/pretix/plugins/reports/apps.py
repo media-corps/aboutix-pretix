@@ -45,7 +45,7 @@ class ReportsApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Report exporter")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = 'FORMAT'
         description = _("Generate printable reports about your sales.")

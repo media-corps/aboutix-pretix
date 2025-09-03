@@ -45,7 +45,7 @@ class PaypalApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("PayPal")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = 'PAYMENT'
         featured = True

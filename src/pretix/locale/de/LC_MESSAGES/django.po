@@ -18294,11 +18294,11 @@ msgstr ""
 
 #: pretix/control/templates/pretixcontrol/auth/oauth_authorization.html:41
 msgid ""
-"This application has <strong>not</strong> been reviewed by the pretix team. "
-"Granting access to your pretix account happens at your own risk."
+"This application has <strong>not</strong> been reviewed by the ABOUTIX team. "
+"Granting access to your ABOUTIX account happens at your own risk."
 msgstr ""
-"Die App wurde <strong>nicht</strong> vom pretix-Team geprüft. Das Gewähren "
-"von Zugriff auf Ihr pretix-Konto erfolgt auf eigene Gefahr."
+"Die App wurde <strong>nicht</strong> vom ABOUTIX-Team geprüft. Das Gewähren "
+"von Zugriff auf Ihr ABOUTIX-Konto erfolgt auf eigene Gefahr."
 
 #: pretix/control/templates/pretixcontrol/auth/oauth_authorization.html:54
 msgid "Error:"
@@ -29358,7 +29358,7 @@ msgstr "Automatischer Check-In"
 #: pretix/plugins/sendmail/apps.py:34 pretix/plugins/statistics/apps.py:34
 #: pretix/plugins/stripe/apps.py:35 pretix/plugins/ticketoutputpdf/apps.py:48
 #: pretix/plugins/webcheckin/apps.py:34
-msgid "the pretix team"
+msgid "the ABOUTIX team"
 msgstr "Das ABOUTIX-Team"
 
 #: pretix/plugins/autocheckin/apps.py:39

@@ -31,7 +31,7 @@ class SendMailApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Send out emails")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         category = 'FEATURE'
         version = version
         featured = True

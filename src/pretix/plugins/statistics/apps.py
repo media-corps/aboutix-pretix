@@ -31,7 +31,7 @@ class StatisticsApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Statistics")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = 'FEATURE'
         description = _("Get a birds-eye view of your event sales with graphical statistics.")

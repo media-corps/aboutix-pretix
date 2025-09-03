@@ -31,7 +31,7 @@ class BadgesApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Badges")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = "FEATURE"
         featured = True

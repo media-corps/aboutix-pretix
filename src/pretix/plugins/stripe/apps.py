@@ -32,7 +32,7 @@ class StripeApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Stripe")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = 'PAYMENT'
         featured = True

@@ -31,7 +31,7 @@ class WebCheckinApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Web-based check-in")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         experimental = True
         category = "FEATURE"

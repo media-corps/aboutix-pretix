@@ -45,7 +45,7 @@ class TicketOutputPdfApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("PDF ticket output")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = 'FORMAT'
         featured = True

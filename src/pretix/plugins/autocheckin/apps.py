@@ -31,7 +31,7 @@ class AutoCheckinApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Automated check-in")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         experimental = False
         category = "FEATURE"
