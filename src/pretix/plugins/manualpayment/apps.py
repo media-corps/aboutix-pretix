@@ -31,7 +31,7 @@ class ManualPaymentApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Manual payment")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = 'PAYMENT'
         description = _("A fully customizable payment method for manual processing.")

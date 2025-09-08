@@ -45,7 +45,7 @@ class CheckinlistsApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Check-in list exporter")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         visible = False
         description = _("This plugin allows you to generate check-in lists for your conference.")

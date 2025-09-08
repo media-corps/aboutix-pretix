@@ -31,7 +31,7 @@ class ReturnURLApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Redirection from order page")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         version = version
         category = 'API'
         description = _("This plugin allows to link to payments and redirect back afterwards. This is useful in "

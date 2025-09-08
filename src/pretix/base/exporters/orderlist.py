@@ -841,7 +841,7 @@ class TransactionListExporter(ListExporter):
     category = pgettext_lazy('export_category', 'Order data')
     description = gettext_lazy('Download a spreadsheet of all substantial changes to orders, i.e. all changes to '
                                'products, prices or tax rates. The information is only accurate for changes made with '
-                               'pretix versions released after October 2021.')
+                               'ABOUTIX versions released after October 2021.')
 
     @cached_property
     def providers(self):

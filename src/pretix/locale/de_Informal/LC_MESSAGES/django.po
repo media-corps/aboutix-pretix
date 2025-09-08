@@ -2617,11 +2617,11 @@ msgstr "Transaktionsdaten"
 msgid ""
 "Download a spreadsheet of all substantial changes to orders, i.e. all "
 "changes to products, prices or tax rates. The information is only accurate "
-"for changes made with pretix versions released after October 2021."
+"for changes made with ABOUTIX versions released after October 2021."
 msgstr ""
 "Tabelle (Excel oder CSV) mit allen Änderungen an der Substanz einer "
 "Bestellung, d.h. allen Änderungen an Produkten, Preisen oder Steuersätzen. "
-"Die Informationen sind nur verlässlich für Änderungen, die mit pretix-"
+"Die Informationen sind nur verlässlich für Änderungen, die mit ABOUTIX-"
 "Versionen von nach Oktober 2021 erstellt wurden."
 
 #: pretix/base/exporters/orderlist.py:858
@@ -12359,10 +12359,10 @@ msgstr "Favicon"
 
 #: pretix/base/settings.py:3059
 msgid ""
-"If you provide a favicon, we will show it instead of the default pretix "
+"If you provide a favicon, we will show it instead of the default ABOUTIX "
 "icon. We recommend a size of at least 200x200px to accommodate most devices."
 msgstr ""
-"Wenn du ein Favicon hochlädst, wird dieses statt des pretix-Logos verwendet. "
+"Wenn du ein Favicon hochlädst, wird dieses statt des ABOUTIX-Logos verwendet. "
 "Wir empfehlen eine Auflösung von 200x200px um alle Endgeräte abzudecken."
 
 #: pretix/base/settings.py:3075
@@ -18268,11 +18268,11 @@ msgstr ""
 
 #: pretix/control/templates/pretixcontrol/auth/oauth_authorization.html:41
 msgid ""
-"This application has <strong>not</strong> been reviewed by the pretix team. "
-"Granting access to your pretix account happens at your own risk."
+"This application has <strong>not</strong> been reviewed by the ABOUTIX team. "
+"Granting access to your ABOUTIX account happens at your own risk."
 msgstr ""
-"Die App wurde <strong>nicht</strong> vom pretix-Team geprüft. Das Gewähren "
-"von Zugriff auf dein pretix-Konto erfolgt auf eigene Gefahr."
+"Die App wurde <strong>nicht</strong> vom ABOUTIX-Team geprüft. Das Gewähren "
+"von Zugriff auf dein ABOUTIX-Konto erfolgt auf eigene Gefahr."
 
 #: pretix/control/templates/pretixcontrol/auth/oauth_authorization.html:54
 msgid "Error:"
@@ -24811,14 +24811,14 @@ msgstr ""
 
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:172
 msgid ""
-"pretix itself only ever sets cookies that are required to provide the "
+"ABOUTIX itself only ever sets cookies that are required to provide the "
 "service requested by the user or to maintain an appropriate level of "
-"security. Therefore, cookies set by pretix itself do not require consent in "
+"security. Therefore, cookies set by ABOUTIX itself do not require consent in "
 "all jurisdictions that we are aware of."
 msgstr ""
-"pretix selbst verwendet nur Cookies, die essentiell sind, um die Leistungen "
-"von pretix technisch mit einem angemessenen Sicherheitsniveau umzusetzen. "
-"Die von pretix gesetzten Cookies erfordern daher in den uns bekannten "
+"ABOUTIX selbst verwendet nur Cookies, die essentiell sind, um die Leistungen "
+"von ABOUTIX technisch mit einem angemessenen Sicherheitsniveau umzusetzen. "
+"Die von ABOUTIX gesetzten Cookies erfordern daher in den uns bekannten "
 "Jurisdiktionen keine Einwilligung."
 
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:180
@@ -24865,9 +24865,9 @@ msgstr ""
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:216
 msgid ""
 "Instead of an URL, you can also configure a text that will be shown within "
-"pretix. This will be ignored if a URL is configured."
+"ABOUTIX. This will be ignored if a URL is configured."
 msgstr ""
-"Statt einer URL kannst du auch einen Text eingeben, der von pretix angezeigt "
+"Statt einer URL kannst du auch einen Text eingeben, der von ABOUTIX angezeigt "
 "wird. Dies wird ignoriert, wenn eine URL konfiguriert wurde."
 
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:228
@@ -25610,10 +25610,10 @@ msgstr "Dieser Webhook wurde in den letzten 30 Tagen nicht aufgerufen."
 
 #: pretix/control/templates/pretixcontrol/organizers/webhooks.html:9
 msgid ""
-"This menu allows you to create webhooks to connect pretix to other online "
+"This menu allows you to create webhooks to connect ABOUTIX to other online "
 "services."
 msgstr ""
-"Dieses Menü erlaubt es dir, mit Webhooks pretix mit anderen Onlinediensten "
+"Dieses Menü erlaubt es dir, mit Webhooks ABOUTIX mit anderen Onlinediensten "
 "zu verbinden."
 
 #: pretix/control/templates/pretixcontrol/organizers/webhooks.html:13
@@ -29313,7 +29313,7 @@ msgstr "Automatischer Check-In"
 #: pretix/plugins/sendmail/apps.py:34 pretix/plugins/statistics/apps.py:34
 #: pretix/plugins/stripe/apps.py:35 pretix/plugins/ticketoutputpdf/apps.py:48
 #: pretix/plugins/webcheckin/apps.py:34
-msgid "the pretix team"
+msgid "the ABOUTIX team"
 msgstr "Das ABOUTIX-Team"
 
 #: pretix/plugins/autocheckin/apps.py:39

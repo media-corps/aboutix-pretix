@@ -3056,7 +3056,7 @@ Your {organizer} team"""))  # noqa: W291
             label=_('Favicon'),
             ext_whitelist=settings.FILE_UPLOAD_EXTENSIONS_FAVICON,
             max_size=settings.FILE_UPLOAD_MAX_SIZE_FAVICON,
-            help_text=_('If you provide a favicon, we will show it instead of the default pretix icon. '
+            help_text=_('If you provide a favicon, we will show it instead of the default ABOUTIX icon. '
                         'We recommend a size of at least 200x200px to accommodate most devices.')
         ),
         'serializer_class': UploadedFileField,

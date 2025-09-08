@@ -33,7 +33,7 @@ class BankTransferApp(AppConfig):
 
     class PretixPluginMeta:
         name = _("Bank transfer")
-        author = _("the pretix team")
+        author = _("the ABOUTIX team")
         category = 'PAYMENT'
         featured = True
         version = version
