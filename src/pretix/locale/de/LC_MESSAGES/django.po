@@ -2616,11 +2616,11 @@ msgstr "Transaktionsdaten"
 msgid ""
 "Download a spreadsheet of all substantial changes to orders, i.e. all "
 "changes to products, prices or tax rates. The information is only accurate "
-"for changes made with pretix versions released after October 2021."
+"for changes made with ABOUTIX versions released after October 2021."
 msgstr ""
 "Tabelle (Excel oder CSV) mit allen Änderungen an der Substanz einer "
 "Bestellung, d.h. allen Änderungen an Produkten, Preisen oder Steuersätzen. "
-"Die Informationen sind nur verlässlich für Änderungen, die mit pretix-"
+"Die Informationen sind nur verlässlich für Änderungen, die mit ABOUTIX-"
 "Versionen von nach Oktober 2021 erstellt wurden."
 
 #: pretix/base/exporters/orderlist.py:858
@@ -24900,9 +24900,9 @@ msgstr ""
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:216
 msgid ""
 "Instead of an URL, you can also configure a text that will be shown within "
-"pretix. This will be ignored if a URL is configured."
+"ABOUTIX. This will be ignored if a URL is configured."
 msgstr ""
-"Statt einer URL kannst du auch einen Text eingeben, der von pretix angezeigt "
+"Statt einer URL kannst du auch einen Text eingeben, der von ABOUTIX angezeigt "
 "wird. Dies wird ignoriert, wenn eine URL konfiguriert wurde."
 
 #: pretix/control/templates/pretixcontrol/organizers/edit.html:228
@@ -25645,10 +25645,10 @@ msgstr "Dieser Webhook wurde in den letzten 30 Tagen nicht aufgerufen."
 
 #: pretix/control/templates/pretixcontrol/organizers/webhooks.html:9
 msgid ""
-"This menu allows you to create webhooks to connect pretix to other online "
+"This menu allows you to create webhooks to connect ABOUTIX to other online "
 "services."
 msgstr ""
-"Dieses Menü erlaubt es Ihnen, mit Webhooks pretix mit anderen Onlinediensten "
+"Dieses Menü erlaubt es Ihnen, mit Webhooks ABOUTIX mit anderen Onlinediensten "
 "zu verbinden."
 
 #: pretix/control/templates/pretixcontrol/organizers/webhooks.html:13
