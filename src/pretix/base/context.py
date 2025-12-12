@@ -35,26 +35,26 @@ def get_powered_by(request, safelink=False):
     d = gs.settings.license_check_input
     if d.get('poweredby_name'):
         if d.get('poweredby_url'):
-            msg = gettext('<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on ABOUTIX</a>').format(
+            msg = gettext('<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on pretix</a>').format(
                 name=d['poweredby_name'],
                 a_name_attr='href="{}" target="_blank" rel="noopener"'.format(
                     sl(d['poweredby_url']) if safelink else d['poweredby_url'],
                 ),
                 a_attr='href="{}" target="_blank" rel="noopener"'.format(
-                    sl('https://aboutix.de') if safelink else 'https://aboutix.de',
+                    sl('https://pretix.eu') if safelink else 'https://pretix.eu',
                 )
             )
         else:
-            msg = gettext('<a %(a_attr)s>ticketing powered by ABOUTIX</a>').format(
+            msg = gettext('<a %(a_attr)s>ticketing powered by pretix</a>').format(
                 name=d['poweredby_name'],
                 a_attr='href="{}" target="_blank" rel="noopener"'.format(
-                    sl('https://aboutix.de') if safelink else 'https://aboutix.de',
+                    sl('https://pretix.eu') if safelink else 'https://pretix.eu',
                 )
             )
     else:
-        msg = gettext('<a %(a_attr)s>ticketing powered by ABOUTIX</a>') % {
+        msg = gettext('<a %(a_attr)s>ticketing powered by pretix</a>') % {
             'a_attr': 'href="{}" target="_blank" rel="noopener"'.format(
-                sl('https://aboutix.de') if safelink else 'https://aboutix.de',
+                sl('https://pretix.eu') if safelink else 'https://aboutix.de',
             )
         }
 
@@ -74,7 +74,7 @@ def contextprocessor(request):
     try:
         ctx['poweredby'] = get_powered_by(request, safelink=False)
     except Exception:
-        ctx['poweredby'] = '<a href="https://aboutix.de/" target="_blank" rel="noopener">powered by ABOUTIX</a>'
+        ctx['poweredby'] = '<a href="https://pretix.eu/" target="_blank" rel="noopener">powered by pretix</a>'
     if settings.DEBUG and 'runserver' not in sys.argv:
         ctx['debug_warning'] = True
     elif 'runserver' in sys.argv:
