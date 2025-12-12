@@ -730,19 +730,19 @@ msgstr ""
 
 #: pretix/base/context.py:38
 #, python-brace-format
-msgid "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on ABOUTIX</a>"
+msgid "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on pretix</a>"
 msgstr ""
-"<a {a_name_attr}>powered by {name}</a> <a {a_attr}>basierend auf ABOUTIX</a>"
+"<a {a_name_attr}>powered by {name}</a> <a {a_attr}>basierend auf pretix</a>"
 
 #: pretix/base/context.py:48
 #, python-brace-format
-msgid "<a {a_attr}>powered by {name} based on ABOUTIX</a>"
-msgstr "<a {a_attr}>powered by {name} basierend auf ABOUTIX</a>"
+msgid "<a {a_attr}>powered by {name} based on pretix</a>"
+msgstr "<a {a_attr}>powered by {name} basierend auf pretix</a>"
 
 #: pretix/base/context.py:55
 #, python-format
-msgid "<a %(a_attr)s>ticketing powered by ABOUTIX</a>"
-msgstr "<a %(a_attr)s>Event-Ticketing mit ABOUTIX</a>"
+msgid "<a %(a_attr)s>ticketing powered by pretix</a>"
+msgstr "<a %(a_attr)s>Event-Ticketing-Software von pretix</a>"
 
 #: pretix/base/context.py:64
 msgid "source code"
@@ -37454,8 +37454,8 @@ msgstr "Kosovo"
 #~ "für ein gutes Scanergebnis benötigt wird."
 
 #~ msgctxt "widget"
-#~ msgid "event ticketing powered by ABOUTIX"
-#~ msgstr "Event-Ticketing mit ABOUTIX"
+#~ msgid "event ticketing powered by pretix"
+#~ msgstr "Event-Ticketing-Software von pretix"
 
 #~ msgid "Order status:"
 #~ msgstr "Bestellstatus:"

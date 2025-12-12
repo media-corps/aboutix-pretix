@@ -729,19 +729,19 @@ msgstr ""
 
 #: pretix/base/context.py:38
 #, python-brace-format
-msgid "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on ABOUTIX</a>"
+msgid "<a {a_name_attr}>powered by {name}</a> <a {a_attr}>based on pretix</a>"
 msgstr ""
-"<a {a_name_attr}>powered by {name}</a> <a {a_attr}>basierend auf ABOUTIX</a>"
+"<a {a_name_attr}>powered by {name}</a> <a {a_attr}>basierend auf pretix</a>"
 
 #: pretix/base/context.py:48
 #, python-brace-format
-msgid "<a {a_attr}>powered by {name} based on ABOUTIX</a>"
-msgstr "<a {a_attr}>powered by {name} basierend auf ABOUTIX</a>"
+msgid "<a {a_attr}>powered by {name} based on pretix</a>"
+msgstr "<a {a_attr}>powered by {name} basierend auf pretix</a>"
 
 #: pretix/base/context.py:55
 #, python-format
-msgid "<a %(a_attr)s>ticketing powered by ABOUTIX</a>"
-msgstr "<a %(a_attr)s>Event-Ticketing mit ABOUTIX</a>"
+msgid "<a %(a_attr)s>ticketing powered by pretix</a>"
+msgstr "<a %(a_attr)s>Event-Ticketing-Software von pretix</a>"
 
 #: pretix/base/context.py:64
 msgid "source code"
@@ -13052,8 +13052,8 @@ msgstr ""
 
 #: pretix/base/templates/pretixbase/email/email_footer.html:3
 #, python-format
-msgid "powered by <a %(a_attr)s>ABOUTIX</a>"
-msgstr "powered by <a %(a_attr)s>ABOUTIX</a>"
+msgid "powered by <a %(a_attr)s>pretix</a>"
+msgstr "powered by <a %(a_attr)s>pretix</a>"
 
 #: pretix/base/templates/pretixbase/email/export_failed.txt:2
 msgid "Your export failed."
@@ -37566,7 +37566,7 @@ msgstr "Kosovo"
 
 #~ msgctxt "widget"
 #~ msgid "event ticketing powered by ABOUTIX"
-#~ msgstr "Event-Ticketing mit ABOUTIX"
+#~ msgstr "Event-Ticketing-Software von pretix"
 
 #~ msgid "Order status:"
 #~ msgstr "Bestellstatus:"
@@ -38461,7 +38461,7 @@ msgstr "Kosovo"
 #~ "Muss erst im Stripe-Account aktiviert werden. Achtung: Trotz des Namens "
 #~ "werden Zahlungen nicht sofort verbucht, sondern benötigen ein wenig Zeit."
 
-#~ msgid "This is a ticket presale system powered by <a %(a_attr)s>ABOUTIX</a>."
+#~ msgid "This is a ticket presale system powered by <a %(a_attr)s>pretix</a>."
 #~ msgstr "Dieser Vorverkauf läuft mit <a %(a_attr)s>ABOUTIX</a>."
 
 #~ msgid "Get started by creating a product"
