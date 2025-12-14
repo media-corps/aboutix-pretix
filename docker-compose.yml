@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  pretix:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:80"
+    volumes:
+      - pretix_data:/data
+      - pretix_config:/etc/pretix
+    environment:
+      - DJANGO_SETTINGS_MODULE=production_settings
+      - DATA_DIR=/data/
+      - AUTOMIGRATE=yes
+    restart: unless-stopped
+
+volumes:
+  pretix_data:
+  pretix_config:
+
